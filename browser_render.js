@@ -347,7 +347,20 @@ export async function renderBrowserMp4({
           octx.save();
           octx.textBaseline = 'alphabetic';
           const yA = yRail - 30, xr = x1;
-          const lab = 'المساحة المبنية في الخريطة', num = aV.toFixed(1), unit = 'كم²';
+          const num = aV.toFixed(1);
+          if (document.documentElement.lang === 'en') {
+            // English, left to right: "Built-up area in the map 42.5 km²", ending at the same right edge
+            const lab = 'Built-up area in the map', unit = 'km²';
+            octx.direction = 'ltr'; octx.textAlign = 'right';
+            octx.font = '500 23px GS, sans-serif'; const wU = octx.measureText(unit).width;
+            octx.fillStyle = `rgba(245,241,233,${(0.90 * aA).toFixed(3)})`; octx.fillText(unit, xr, yA);
+            octx.font = '500 25px GSM, GS, monospace'; const wN = octx.measureText(num).width;
+            octx.fillStyle = `rgba(237,160,132,${(0.98 * aA).toFixed(3)})`; octx.fillText(num, xr - wU - 8, yA);
+            octx.font = '500 23px GS, sans-serif';
+            octx.fillStyle = `rgba(245,241,233,${(0.90 * aA).toFixed(3)})`; octx.fillText(lab, xr - wU - 8 - wN - 12, yA);
+            octx.restore();
+          } else {
+          const lab = 'المساحة المبنية في الخريطة', unit = 'كم²';
           octx.font = '500 23px GS, sans-serif'; octx.direction = 'rtl'; octx.textAlign = 'right';
           octx.fillStyle = `rgba(245,241,233,${(0.90 * aA).toFixed(3)})`; octx.fillText(lab, xr, yA);
           const wL = octx.measureText(lab).width;
@@ -357,6 +370,7 @@ export async function renderBrowserMp4({
           octx.font = '500 23px GS, sans-serif'; octx.direction = 'rtl'; octx.textAlign = 'right';
           octx.fillStyle = `rgba(245,241,233,${(0.90 * aA).toFixed(3)})`; octx.fillText(unit, xr - wL - 12 - wN - 10, yA);
           octx.restore();
+          }
         }
 
         // Bold glowing orange playhead dot (2x presence as it glides across the decades)

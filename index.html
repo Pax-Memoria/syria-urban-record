@@ -807,12 +807,18 @@ async function init() {
     const sRatio = SLAB_SIZE / 10.8;
     const tc = document.createElement('canvas');
     const tctx = tc.getContext('2d');
-    const fSz = 34, padX = 42, padY = 26, tracking = 4.2;
+    let fSz = 34, tracking = 4.2;
+    const padX = 42, padY = 26;
     tctx.font = `500 ${fSz}px GSM, monospace`;
     let fullTextW = 0;
     const isArabicTitle = /[\u0600-\u06FF]/.test(label);
     if (isArabicTitle) { tctx.font = `500 ${fSz}px GS, "Geeza Pro", "SF Arabic", sans-serif`; fullTextW = tctx.measureText(label).width; tctx.font = `500 ${fSz}px GSM, monospace`; }
-    else for (let i = 0; i < label.length; i++) fullTextW += tctx.measureText(label[i]).width + (i < label.length - 1 ? tracking : 0);
+    else {
+      for (let i = 0; i < label.length; i++) fullTextW += tctx.measureText(label[i]).width + (i < label.length - 1 ? tracking : 0);
+      // a long Latin title (the English ones) is set smaller so it fits the widest card instead of being cut off
+      const k = Math.min(1, (1024 - padX * 2) / fullTextW);
+      if (k < 1) { fSz *= k; tracking *= k; fullTextW *= k; tctx.font = `500 ${fSz}px GSM, monospace`; }
+    }
     const cw = Math.max(360, Math.min(1024, Math.ceil(fullTextW + padX * 2)));
     const ch = Math.ceil(padY * 2 + fSz * 1.25);
     tc.width = cw; tc.height = ch;
@@ -1123,13 +1129,26 @@ async function init() {
     return [words.slice(0, bestIdx).join(' '), words.slice(bestIdx).join(' ')];
   }
 
+  function wrapThreeLines(str) {
+    const words = String(str || '').trim().split(/\s+/);
+    const len = a => a.join(' ').length;
+    let best = null, bestMax = 1e9;
+    for (let i = 1; i < words.length - 1; i++) for (let j = i + 1; j < words.length; j++) {
+      const m = Math.max(len(words.slice(0, i)), len(words.slice(i, j)), len(words.slice(j)));
+      if (m < bestMax) { bestMax = m; best = [i, j]; }
+    }
+    if (!best) return wrapBalancedLines(str, 28);
+    return [words.slice(0, best[0]).join(' '), words.slice(best[0], best[1]).join(' '), words.slice(best[1]).join(' ')];
+  }
+
   let lastHoloKey = '';
   function renderHoloPanel(text, xKm, zKm, yawDeg, prog = 1.0) {
     const key = `${text}|${prog >= 1 ? "done" : Math.round(prog * 40)}|${document.fonts?.status}`; // always redraw the finished text once (a cached 0.99 frame dropped the last letter), and again once web fonts load
     if (key !== lastHoloKey) {
       lastHoloKey = key;
       const fSz = 36, padX = 28, padY = 18, lineH = Math.round(fSz * 1.28);
-      const lines = wrapBalancedLines(text, 28);
+      // English captions run longer than the Arabic ones; past 95 characters they take three lines so they fit a 9:16 frame
+      const lines = (!/[\u0600-\u06FF]/.test(text) && String(text).trim().length > 95) ? wrapThreeLines(text) : wrapBalancedLines(text, 28);
       holoCtx.font = /[\u0600-\u06FF]/.test(text) ? `500 ${fSz}px GS, "Geeza Pro", "SF Arabic", sans-serif` : `500 ${fSz}px GS, sans-serif`;
       const maxW = Math.max(...lines.map(l => holoCtx.measureText(l).width));
       const cw = Math.min(1200, Math.ceil(maxW + padX * 2));
