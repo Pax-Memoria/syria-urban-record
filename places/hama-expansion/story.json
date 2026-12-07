@@ -1,0 +1,198 @@
+{
+  "title": "حماة · خريطة تاريخية للتوسع العمراني 1937–2020",
+  "lat": 35.1332,
+  "lon": 36.7578,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1937: FFLL plan Hama 1:10,000 (1937 cadastre, September 1941 edition), BnF via Wikimedia Commons · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2016-07 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1937.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1937:",
+      "caption": "حماة على ضفتي العاصي حول القلعة والنواعير. خريطة 1937 تغطي المدينة وحدها، لا القرى حولها.",
+      "xKm": -0.94,
+      "zKm": -0.03,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1937–1975:",
+      "caption": "المدينة تتسع حول نواتها القديمة على ضفتي العاصي.",
+      "xKm": -0.79,
+      "zKm": 1.02,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع قليلًا في الشمال الشرقي قرب عين الباد.",
+      "xKm": 2.39,
+      "zKm": -2.31,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يمتد غربًا نحو كازو.",
+      "xKm": -2.45,
+      "zKm": -0.73,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يتسع في الجنوب الغربي، في حي غرب المشتل.",
+      "xKm": -1.42,
+      "zKm": 2.6,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يصل في الشمال الشرقي إلى جبرين.",
+      "xKm": 3.07,
+      "zKm": -3.86,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1937:",
+      "name": "المدينة القديمة",
+      "caption": "حماة على ضفتي العاصي حول القلعة والنواعير. خريطة 1937 تغطي المدينة وحدها، لا القرى حولها.",
+      "xKm": -0.94,
+      "zKm": -0.03,
+      "era": "1937"
+    },
+    {
+      "year": "1937–1975:",
+      "name": "أطراف المدينة",
+      "caption": "المدينة تتسع حول نواتها القديمة على ضفتي العاصي.",
+      "xKm": -0.79,
+      "zKm": 1.02,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "قرب عين الباد",
+      "caption": "البناء يتسع قليلًا في الشمال الشرقي قرب عين الباد.",
+      "xKm": 2.39,
+      "zKm": -2.31,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "قرب كازو",
+      "caption": "البناء يمتد غربًا نحو كازو.",
+      "xKm": -2.45,
+      "zKm": -0.73,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "غرب المشتل",
+      "caption": "البناء يتسع في الجنوب الغربي، في حي غرب المشتل.",
+      "xKm": -1.42,
+      "zKm": 2.6,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "جبرين",
+      "caption": "البناء يصل في الشمال الشرقي إلى جبرين.",
+      "xKm": 3.07,
+      "zKm": -3.86,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 13.7,
+    "1985": 15.5,
+    "2000": 22.7,
+    "2010": 29.1,
+    "2020": 33.2
+  },
+  "landmarks": [
+    {
+      "name": "ملعب حماة البلدي",
+      "year": 1958,
+      "xKm": 0.4,
+      "zKm": 1.78,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "stadium"
+    },
+    {
+      "name": "متحف حماة الوطني",
+      "year": 1999,
+      "xKm": -0.35,
+      "zKm": -0.76,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "museum"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20160706",
+    "dateLabel": "حزيران–تموز 2016",
+    "counts": {
+      "D": 9459,
+      "S": 404,
+      "M": 666
+    },
+    "total": 10529
+  }
+}

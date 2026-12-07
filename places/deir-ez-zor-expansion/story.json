@@ -1,0 +1,234 @@
+{
+  "title": "دير الزور · خريطة تاريخية للتوسع العمراني 1942–2020",
+  "lat": 35.335,
+  "lon": 40.145,
+  "halfKm": 5.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1942: Service géographique des FFL, BnF · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2017-11 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1942.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1942:",
+      "caption": "المدينة على الضفة اليمنى للفرات، ويعبره جسر معلق بناه الفرنسيون.",
+      "xKm": 0.02,
+      "zKm": -0.11,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1942–1975:",
+      "caption": "البناء يمتد غربًا بعيدًا عن النهر إلى أحياء القصور والجورة.",
+      "xKm": -1.54,
+      "zKm": -0.65,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "المدينة تمتد جنوبًا نحو الجفرة على الطريق إلى الميادين.",
+      "xKm": 0.62,
+      "zKm": 2.27,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "حي المهاجرين يتسع في الطرف الغربي للمدينة.",
+      "xKm": -2.94,
+      "zKm": -0.98,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يتسع على الضفة الشمالية للفرات في الصالحية.",
+      "xKm": 1.81,
+      "zKm": -2.07,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يصل شرقًا إلى حطلة على الضفة الشمالية.",
+      "xKm": 3.38,
+      "zKm": -0.96,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1942:",
+      "name": "المدينة القديمة",
+      "caption": "المدينة على الضفة اليمنى للفرات، ويعبره جسر معلق بناه الفرنسيون.",
+      "xKm": 0.02,
+      "zKm": -0.11,
+      "era": "1942"
+    },
+    {
+      "year": "1942–1975:",
+      "name": "القصور",
+      "caption": "البناء يمتد غربًا بعيدًا عن النهر إلى أحياء القصور والجورة.",
+      "xKm": -1.54,
+      "zKm": -0.65,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "الجفرة",
+      "caption": "المدينة تمتد جنوبًا نحو الجفرة على الطريق إلى الميادين.",
+      "xKm": 0.62,
+      "zKm": 2.27,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "المهاجرين",
+      "caption": "حي المهاجرين يتسع في الطرف الغربي للمدينة.",
+      "xKm": -2.94,
+      "zKm": -0.98,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "الصالحية",
+      "caption": "البناء يتسع على الضفة الشمالية للفرات في الصالحية.",
+      "xKm": 1.81,
+      "zKm": -2.07,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "حطلة",
+      "caption": "البناء يصل شرقًا إلى حطلة على الضفة الشمالية.",
+      "xKm": 3.38,
+      "zKm": -0.96,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 7.4,
+    "1985": 8.3,
+    "2000": 11.2,
+    "2010": 12.7,
+    "2020": 13.6
+  },
+  "landmarks": [
+    {
+      "name": "الجسر المعلق",
+      "year": 1931,
+      "xKm": 0.57,
+      "zKm": -1.13,
+      "atEvent": 0,
+      "era": "1942",
+      "kind": "bridge"
+    },
+    {
+      "name": "كنيسة الآباء الكبوشيين",
+      "year": 1930,
+      "xKm": -0.69,
+      "zKm": -0.46,
+      "atEvent": 0,
+      "era": "1942",
+      "kind": "church"
+    },
+    {
+      "name": "ملعب دير الزور البلدي",
+      "year": 1960,
+      "xKm": 0.11,
+      "zKm": 1.17,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "stadium"
+    },
+    {
+      "name": "محطة قطار دير الزور",
+      "year": 1973,
+      "xKm": 1.56,
+      "zKm": -2.03,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "railway station"
+    },
+    {
+      "name": "جسر السياسية",
+      "year": 1980,
+      "xKm": 1.04,
+      "zKm": -0.72,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "bridge"
+    },
+    {
+      "name": "متحف دير الزور",
+      "year": 1996,
+      "xKm": -1.08,
+      "zKm": -0.64,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "museum"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20171109",
+    "dateLabel": "تشرين الثاني 2017",
+    "counts": {
+      "D": 1159,
+      "S": 2367,
+      "M": 2862
+    },
+    "total": 6388
+  }
+}

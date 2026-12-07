@@ -1,0 +1,173 @@
+{
+  "title": "الحسكة · خريطة تاريخية للتوسع العمراني 1975–2020",
+  "lat": 36.504,
+  "lon": 40.7436,
+  "halfKm": 5.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1975:",
+      "caption": "المدينة عند التقاء نهري الخابور والجغجغ.",
+      "xKm": 0.0,
+      "zKm": -0.0,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع جنوبًا نحو حي الزهور.",
+      "xKm": 1.56,
+      "zKm": 3.03,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يتسع غربًا في حي الناصرة.",
+      "xKm": -1.29,
+      "zKm": -0.71,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "حي الزهور يتسع في جنوب المدينة.",
+      "xKm": 0.91,
+      "zKm": 3.4,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "بناء جديد يظهر غربًا على أطراف المدينة.",
+      "xKm": -2.86,
+      "zKm": 0.94,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1975:",
+      "name": "وسط المدينة",
+      "caption": "المدينة عند التقاء نهري الخابور والجغجغ.",
+      "xKm": 0.0,
+      "zKm": -0.0,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "قرب حي الزهور",
+      "caption": "البناء يتسع جنوبًا نحو حي الزهور.",
+      "xKm": 1.56,
+      "zKm": 3.03,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "الناصرة",
+      "caption": "البناء يتسع غربًا في حي الناصرة.",
+      "xKm": -1.29,
+      "zKm": -0.71,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "الزهور",
+      "caption": "حي الزهور يتسع في جنوب المدينة.",
+      "xKm": 0.91,
+      "zKm": 3.4,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "غرب المدينة",
+      "caption": "بناء جديد يظهر غربًا على أطراف المدينة.",
+      "xKm": -2.86,
+      "zKm": 0.94,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 9.4,
+    "1985": 10.7,
+    "2000": 14.3,
+    "2010": 19.5,
+    "2020": 23.0
+  },
+  "landmarks": [
+    {
+      "name": "الجامع الكبير",
+      "year": 1954,
+      "xKm": 0.22,
+      "zKm": 0.44,
+      "atEvent": 0,
+      "era": "1975",
+      "kind": "major mosque"
+    },
+    {
+      "name": "كاتدرائية مار جرجس",
+      "year": 1964,
+      "xKm": 0.48,
+      "zKm": 0.19,
+      "atEvent": 0,
+      "era": "1975",
+      "kind": "major church"
+    },
+    {
+      "name": "محطة قطار الحسكة",
+      "year": 1976,
+      "xKm": -0.9,
+      "zKm": -0.37,
+      "atEvent": 1,
+      "era": "1985",
+      "kind": "railway station"
+    }
+  ]
+}

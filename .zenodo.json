@@ -1,0 +1,73 @@
+{
+  "title": "Syria Urban Record: A historical map of urban expansion, 1906–2020",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "Al Jaloud, Abdulrahman",
+      "affiliation": "Pax Memoria"
+    }
+  ],
+  "description": "<p>Syria Urban Record brings together, in one place, what is documented about the growth of fourteen Syrian cities, namely the governorate centres and Douma. For each city, a square of 15 × 15 km or 10 × 10 km around its centre shows where the city grew in each period.</p><p>The record begins with old maps, the oldest a plan of Damascus from 1906, and covers eleven cities in this way. It then moves on to satellite data on built-up land from 1975 to 2020, taken from the Global Human Settlement Layer (GHSL) of the European Commission's Joint Research Centre. It ends with assessments of building damage from UNITAR-UNOSAT satellite imagery for nine cities, dated between 2014 and 2017. Each city also has dated landmarks, and each landmark has a source.</p><p>With the fall of the Syrian regime in December 2024, a period of wide-scale reconstruction is beginning. Many decisions will be made about which neighbourhoods are restored, demolished, or rebuilt, and these decisions are hard to judge without knowing what the cities looked like before and how they grew. The aim of this work is for the data to serve as an open, dated reference that researchers, journalists, organisations, and the people of these cities can return to, in order to compare what is built today with what stood before.</p><p>The record does not describe the cities in December 2024 or later. GHSL ends in 2020 and does not record destruction, and the damage assessments end in 2017 and do not cover the earthquake of February 2023.</p><p>Arabic title: السجل العمراني لسوريا: خريطة تاريخية للتوسع العمراني، 1906–2020</p>",
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Syria",
+    "urban expansion",
+    "urban growth",
+    "reconstruction",
+    "built-up area",
+    "GHSL",
+    "historical maps",
+    "building damage",
+    "UNOSAT",
+    "Damascus",
+    "Aleppo",
+    "Homs",
+    "Hama",
+    "Latakia",
+    "Tartus",
+    "Idlib",
+    "Raqqa",
+    "Hasakah",
+    "Daraa",
+    "Suwayda",
+    "Quneitra",
+    "Douma",
+    "Deir ez-Zor",
+    "open data",
+    "GIS"
+  ],
+  "language": "eng",
+  "locations": [
+    {
+      "place": "Syria",
+      "lat": 34.8,
+      "lon": 38.99
+    }
+  ],
+  "dates": [
+    {
+      "type": "Valid",
+      "start": "1906-01-01",
+      "end": "2020-12-31",
+      "description": "Period covered by the maps and data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://data.humdata.org/organization/unosat",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "notes": "The data do not describe the cities in December 2024 or later: GHSL ends in 2020 and does not record destruction, and the damage assessments end in 2017."
+}

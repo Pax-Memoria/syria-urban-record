@@ -1,0 +1,346 @@
+{
+ "_note": "English text for index.html?lang=en. Keys are the Arabic text in story.json; a caption or name whose Arabic has changed falls back to Arabic until its key here is updated. Draft translation, not yet reviewed.",
+ "home": "Syria Urban Record · A historical map of urban expansion, 1906–2020",
+ "places": {
+  "damascus-expansion": {
+   "title": "Damascus · Historical map of urban expansion, 1906–2020",
+   "captions": {
+    "دمشق داخل السور، ومعها حي الميدان جنوبًا والصالحية على سفح قاسيون.": "Damascus within its walls, with al-Midan to the south and al-Salihiyah on the slope of Mount Qasioun.",
+    "المدينة تخرج من أسوارها غربًا وشمالًا، ويضع إيكوشار مخططها العام عام 1968.": "The city grows beyond its walls to the west and north, and Écochard draws up its master plan in 1968.",
+    "السكن غير المنظم يتسع على أطراف المدينة، ومنه حي عش الورور على سفح قاسيون.": "Informal housing spreads on the edges of the city, including Ish al-Warwar on the slope of Qasioun.",
+    "البناء يتجه نحو الشمال الغربي على امتداد وادي بردى، فتقوم ضاحية دمّر.": "Building moves north-west along the Barada valley, and the Dummar suburb is built.",
+    "جرمانا تتسع بسرعة بعد عام 2003 مع وصول اللاجئين العراقيين.": "Jaramana grows quickly after 2003, as Iraqi refugees arrive.",
+    "البناء يصل في الشمال الغربي إلى جمرايا، على أطراف قدسيا.": "In the north-west, building reaches Jamraya, on the edge of Qudsaya."
+   },
+   "names": {
+    "المدينة القديمة": "Old city",
+    "أبو رمانة والمالكي": "Abu Rummaneh and al-Malki",
+    "عش الورور": "Ish al-Warwar",
+    "ضاحية دمّر": "Dummar suburb",
+    "جرمانا": "Jaramana",
+    "جمرايا": "Jamraya"
+   },
+   "landmarks": {
+    "محطة الحجاز": "Hejaz Railway Station",
+    "المتحف الوطني": "National Museum",
+    "ملعب الجلاء": "Al-Jalaa Stadium",
+    "المكتبة الوطنية": "National Library",
+    "المستشفى الوطني الجامعي": "National University Hospital",
+    "جسر البرامكة – أبو رمانة": "Baramkeh–Abu Rummaneh Bridge",
+    "دار الأوبرا": "Opera House",
+    "شام سيتي سنتر": "Cham City Center",
+    "ملعب المحافظة": "Al-Muhafaza Stadium"
+   }
+  },
+  "aleppo-expansion": {
+   "title": "Aleppo · Historical map of urban expansion, 1942–2020",
+   "captions": {
+    "حلب حول قلعتها وأسواقها القديمة، مع أحياء جديدة شمالاً وغرباً. لوحة 1942 لا تغطي أقصى الشمال.": "Aleppo around its citadel and old souks, with new quarters to the north and west. The 1942 sheet does not cover the far north.",
+    "المدينة تتسع في كل الاتجاهات حول نواتها القديمة.": "The city grows in every direction around its old core.",
+    "البناء يتسع قليلًا في الجنوب الغربي نحو الحمدانية.": "Building grows a little in the south-west, towards al-Hamdaniyah.",
+    "البناء يتسع في الشمال الشرقي، ومنه حي الحيدرية.": "Building grows in the north-east, including the al-Haydariyah quarter.",
+    "مشاريع السكن تتسع في الجنوب الغربي، ومنها مشروع 1070 شقة.": "Housing projects grow in the south-west, including the 1070 Apartments project.",
+    "البناء يتسع غربًا قرب حي حلب الجديدة.": "Building grows to the west, near the New Aleppo quarter."
+   },
+   "names": {
+    "القلعة": "Citadel",
+    "غرب المدينة": "West of the city",
+    "قرب الحمدانية": "Near al-Hamdaniyah",
+    "الحيدرية": "Al-Haydariyah",
+    "مشروع 1070 شقة": "1070 Apartments project",
+    "قرب حلب الجديدة": "Near New Aleppo"
+   },
+   "landmarks": {
+    "محطة بغداد": "Baghdad Railway Station",
+    "السراي الكبير": "Grand Serail",
+    "ملعب حلب البلدي": "Aleppo Municipal Stadium",
+    "الحديقة العامة": "Public Park",
+    "الصالة الرياضية بالجميلية": "Al-Jamiliyah Sports Hall",
+    "جامع التوحيد": "Tawhid Mosque",
+    "ملعب الحمدانية": "Al-Hamdaniyah Stadium",
+    "جامع الرحمن": "Al-Rahman Mosque",
+    "ملعب حلب الدولي": "Aleppo International Stadium",
+    "حديقة الصنوبري": "Al-Sanawbari Park"
+   }
+  },
+  "douma-expansion": {
+   "title": "Douma · Historical map of urban expansion, 1937–2020",
+   "captions": {
+    "دوما بلدة بين بساتين الغوطة، وحولها قرى صغيرة منها حرستا وعربين ومسرابا.": "Douma is a town among the orchards of the Ghouta, surrounded by small villages such as Harasta, Arbin, and Misraba.",
+    "دوما والقرى حولها تتسع حول أنويتها القديمة.": "Douma and the villages around it grow around their old cores.",
+    "النمو قليل، وأكثره على أطراف دوما الشمالية.": "Growth is small, and most of it is on the northern edge of Douma.",
+    "بناء جديد يظهر في الشمال الغربي، وراء طريق دمشق حلب الدولي.": "New building appears in the north-west, beyond the Damascus–Aleppo highway.",
+    "البناء يتسع في الطرف الشمالي الشرقي لدوما.": "Building grows on the north-eastern edge of Douma.",
+    "البناء يتسع جنوب دوما.": "Building grows south of Douma."
+   },
+   "names": {
+    "دوما": "Douma",
+    "أطراف دوما": "Edges of Douma",
+    "شمال دوما": "North of Douma",
+    "وراء الطريق الدولي": "Beyond the highway",
+    "شمال شرق دوما": "North-east of Douma",
+    "جنوب دوما": "South of Douma"
+   },
+   "landmarks": {
+    "جامع دوما الكبير": "Grand Mosque of Douma"
+   }
+  },
+  "homs-expansion": {
+   "title": "Homs · Historical map of urban expansion, 1944–2020",
+   "captions": {
+    "حمص حول قلعتها وأحيائها القديمة. خريطة 1944 تغطي المدينة وحدها، لا القرى حولها.": "Homs around its citadel and old quarters. The 1944 map covers only the city, not the villages around it.",
+    "المدينة تتسع حول نواتها القديمة في كل الاتجاهات.": "The city grows around its old core in every direction.",
+    "البناء يتسع شرقًا نحو بلدة فيروزة.": "Building grows to the east, towards the town of Fairouzeh.",
+    "ضاحية الوليد وحي وادي الذهب يتسعان جنوب المدينة.": "The al-Walid suburb and the Wadi al-Dhahab quarter grow south of the city.",
+    "البناء يتسع شرقًا بين المدينة وبلدة زيدل.": "Building grows to the east, between the city and the town of Zaidal.",
+    "مشاريع السكن الشبابي تقوم في الجنوب الغربي قرب قرية الضبية.": "Youth housing projects are built in the south-west, near the village of al-Dabaa."
+   },
+   "names": {
+    "وسط المدينة": "City centre",
+    "أطراف المدينة": "Edges of the city",
+    "قرب فيروزة": "Near Fairouzeh",
+    "وادي الذهب": "Wadi al-Dhahab",
+    "بين حمص وزيدل": "Between Homs and Zaidal",
+    "السكن الشبابي": "Youth housing"
+   },
+   "landmarks": {
+    "جامع خالد بن الوليد": "Khalid ibn al-Walid Mosque",
+    "الساعة القديمة": "Old Clock Tower",
+    "ملعب خالد بن الوليد": "Khalid ibn al-Walid Stadium",
+    "الساعة الجديدة": "New Clock Tower",
+    "جامعة حمص": "Homs University",
+    "ملعب بابا عمرو": "Baba Amr Stadium"
+   }
+  },
+  "hama-expansion": {
+   "title": "Hama · Historical map of urban expansion, 1937–2020",
+   "captions": {
+    "حماة على ضفتي العاصي حول القلعة والنواعير. خريطة 1937 تغطي المدينة وحدها، لا القرى حولها.": "Hama on both banks of the Orontes, around the citadel and the norias. The 1937 map covers only the city, not the villages around it.",
+    "المدينة تتسع حول نواتها القديمة على ضفتي العاصي.": "The city grows around its old core on both banks of the Orontes.",
+    "البناء يتسع قليلًا في الشمال الشرقي قرب عين الباد.": "Building grows a little in the north-east, near Ain al-Bad.",
+    "البناء يمتد غربًا نحو كازو.": "Building spreads west towards Kazo.",
+    "البناء يتسع في الجنوب الغربي، في حي غرب المشتل.": "Building grows in the south-west, in the Gharb al-Mashtal quarter.",
+    "البناء يصل في الشمال الشرقي إلى جبرين.": "In the north-east, building reaches Jibrin."
+   },
+   "names": {
+    "المدينة القديمة": "Old city",
+    "أطراف المدينة": "Edges of the city",
+    "قرب عين الباد": "Near Ain al-Bad",
+    "قرب كازو": "Near Kazo",
+    "غرب المشتل": "Gharb al-Mashtal",
+    "جبرين": "Jibrin"
+   },
+   "landmarks": {
+    "ملعب حماة البلدي": "Hama Municipal Stadium",
+    "متحف حماة الوطني": "Hama National Museum"
+   }
+  },
+  "latakia-expansion": {
+   "title": "Latakia · Historical map of urban expansion, 1941–2020",
+   "captions": {
+    "اللاذقية بلدة على الساحل حول مرفئها، تحيط بها البساتين.": "Latakia is a coastal town around its port, surrounded by orchards.",
+    "المدينة تتسع شمالًا وشرقًا على حساب البساتين.": "The city grows north and east, at the expense of the orchards.",
+    "البناء يتسع قليلًا نحو الشمال في حي الدعتور.": "Building grows a little to the north, in the al-Daatour quarter.",
+    "البناء يتجه شرقًا على الطريق نحو قرية الشير.": "Building moves east along the road towards the village of al-Shir.",
+    "البناء يملأ الأرض بين المدينة وسنجوان في الشمال الشرقي.": "Building fills the land between the city and Sinjwan in the north-east.",
+    "البناء يقترب شرقًا من قرية ستخريس.": "To the east, building comes close to the village of Stakhris."
+   },
+   "names": {
+    "البلدة القديمة": "Old town",
+    "شمال البلدة القديمة": "North of the old town",
+    "الدعتور": "Al-Daatour",
+    "قرب الشير": "Near al-Shir",
+    "قرب سنجوان": "Near Sinjwan",
+    "قرب ستخريس": "Near Stakhris"
+   },
+   "landmarks": {
+    "كنيسة اللاتين": "Latin Church",
+    "مرفأ اللاذقية": "Port of Latakia",
+    "محطة قطار اللاذقية": "Latakia Railway Station",
+    "الملعب البلدي": "Municipal Stadium",
+    "المدينة الرياضية": "Sports City"
+   }
+  },
+  "idlib-expansion": {
+   "title": "Idlib · Historical map of urban expansion, 1943–2020",
+   "captions": {
+    "إدلب بلدة صغيرة داخل طريق دائري مثمّن، تحيط بها البساتين.": "Idlib is a small town inside an eight-sided ring road, surrounded by orchards.",
+    "المدينة تخرج من طريقها الدائري القديم إلى السهل الزراعي حولها.": "The city grows beyond its old ring road into the farmland around it.",
+    "النمو في هذه الفترة قليل، وأكثره في الطرف الشرقي.": "Growth in this period is small, and most of it is on the eastern edge.",
+    "البناء يملأ الطرف الشرقي حول المنطقة الصناعية.": "Building fills the eastern edge around the industrial area.",
+    "حي مساكن المعلمين يتسع جنوب المدينة.": "The Teachers' Housing quarter grows south of the city.",
+    "البناء الجديد في هذه البيانات قليل، وأكثره في حي البقعة شمالًا.": "These data show little new building, and most of it is in the al-Buqaa quarter to the north."
+   },
+   "names": {
+    "البلدة القديمة": "Old town",
+    "خارج الطريق الدائري": "Beyond the ring road",
+    "الطرف الشرقي": "Eastern edge",
+    "المنطقة الصناعية": "Industrial area",
+    "مساكن المعلمين": "Teachers' Housing",
+    "البقعة": "Al-Buqaa"
+   },
+   "landmarks": {
+    "ملعب إدلب البلدي": "Idlib Municipal Stadium",
+    "متحف إدلب": "Idlib Museum"
+   }
+  },
+  "hasakah-expansion": {
+   "title": "Hasakah · Historical map of urban expansion, 1975–2020",
+   "captions": {
+    "المدينة عند التقاء نهري الخابور والجغجغ.": "The city lies where the Khabur and Jaghjagh rivers meet.",
+    "البناء يتسع جنوبًا نحو حي الزهور.": "Building grows to the south, towards the al-Zuhour quarter.",
+    "البناء يتسع غربًا في حي الناصرة.": "Building grows to the west, in the al-Nasirah quarter.",
+    "حي الزهور يتسع في جنوب المدينة.": "The al-Zuhour quarter grows in the south of the city.",
+    "بناء جديد يظهر غربًا على أطراف المدينة.": "New building appears to the west, on the edge of the city."
+   },
+   "names": {
+    "وسط المدينة": "City centre",
+    "قرب حي الزهور": "Near al-Zuhour",
+    "الناصرة": "Al-Nasirah",
+    "الزهور": "Al-Zuhour",
+    "غرب المدينة": "West of the city"
+   },
+   "landmarks": {
+    "الجامع الكبير": "Grand Mosque",
+    "كاتدرائية مار جرجس": "Cathedral of Saint George",
+    "محطة قطار الحسكة": "Hasakah Railway Station"
+   }
+  },
+  "deir-ez-zor-expansion": {
+   "title": "Deir ez-Zor · Historical map of urban expansion, 1942–2020",
+   "captions": {
+    "المدينة على الضفة اليمنى للفرات، ويعبره جسر معلق بناه الفرنسيون.": "The city lies on the right bank of the Euphrates, crossed by a suspension bridge built by the French.",
+    "البناء يمتد غربًا بعيدًا عن النهر إلى أحياء القصور والجورة.": "Building spreads west, away from the river, into the al-Qusour and al-Joura quarters.",
+    "المدينة تمتد جنوبًا نحو الجفرة على الطريق إلى الميادين.": "The city spreads south towards al-Jafra, on the road to al-Mayadin.",
+    "حي المهاجرين يتسع في الطرف الغربي للمدينة.": "The al-Muhajirin quarter grows on the western edge of the city.",
+    "البناء يتسع على الضفة الشمالية للفرات في الصالحية.": "Building grows on the north bank of the Euphrates, in al-Salihiyah.",
+    "البناء يصل شرقًا إلى حطلة على الضفة الشمالية.": "To the east, building reaches Hatla on the north bank."
+   },
+   "names": {
+    "المدينة القديمة": "Old city",
+    "القصور": "Al-Qusour",
+    "الجفرة": "Al-Jafra",
+    "المهاجرين": "Al-Muhajirin",
+    "الصالحية": "Al-Salihiyah",
+    "حطلة": "Hatla"
+   },
+   "landmarks": {
+    "الجسر المعلق": "Suspension Bridge",
+    "كنيسة الآباء الكبوشيين": "Capuchin Church",
+    "ملعب دير الزور البلدي": "Deir ez-Zor Municipal Stadium",
+    "محطة قطار دير الزور": "Deir ez-Zor Railway Station",
+    "جسر السياسية": "Al-Siyasiyah Bridge",
+    "متحف دير الزور": "Deir ez-Zor Museum"
+   }
+  },
+  "tartus-expansion": {
+   "title": "Tartus · Historical map of urban expansion, 1942–2020",
+   "captions": {
+    "طرطوس بلدة صغيرة على الشاطئ، وقبالتها جزيرة أرواد.": "Tartus is a small town on the shore, facing the island of Arwad.",
+    "المدينة تتسع على الساحل شمال البلدة القديمة وجنوبها.": "The city grows along the coast, north and south of the old town.",
+    "النمو قليل في هذه الفترة، ومعظمه داخل المدينة.": "Growth is small in this period, and most of it is inside the city.",
+    "البناء يمتد جنوبًا باتجاه عنّابية.": "Building spreads south towards Annabiyeh.",
+    "البناء يملأ الأرض في جنوب المدينة.": "Building fills the land in the south of the city.",
+    "البناء يتسع في الطرف الشمالي للمدينة.": "Building grows on the northern edge of the city."
+   },
+   "names": {
+    "البلدة القديمة": "Old town",
+    "جنوب البلدة القديمة": "South of the old town",
+    "وسط المدينة": "City centre",
+    "جنوب المدينة": "South of the city",
+    "شمال المدينة": "North of the city"
+   },
+   "landmarks": {
+    "مرفأ طرطوس": "Port of Tartus"
+   }
+  },
+  "raqqa-expansion": {
+   "title": "Raqqa · Historical map of urban expansion, 1975–2020",
+   "captions": {
+    "المدينة على الضفة الشمالية لنهر الفرات.": "The city lies on the north bank of the Euphrates.",
+    "البناء يتسع شمالًا في حي البعث.": "Building grows to the north, in the al-Baath quarter.",
+    "البناء يتسع غربًا في حي الدرعية.": "Building grows to the west, in the al-Dir'iyah quarter.",
+    "البناء يتسع شرقًا في حي تشرين.": "Building grows to the east, in the Tishreen quarter.",
+    "البناء يتسع في الطرف الشرقي، في حي البتاني.": "Building grows on the eastern edge, in the al-Battani quarter."
+   },
+   "names": {
+    "وسط المدينة": "City centre",
+    "البعث": "Al-Baath",
+    "الدرعية": "Al-Dir'iyah",
+    "تشرين": "Tishreen",
+    "البتاني": "Al-Battani"
+   },
+   "landmarks": {
+    "جسر المنصور": "Al-Mansour Bridge",
+    "محطة قطار الرقة": "Raqqa Railway Station",
+    "متحف الرقة الأثري": "Raqqa Museum",
+    "مسجد أويس القرني": "Uwais al-Qarani Mosque"
+   }
+  },
+  "daraa-expansion": {
+   "title": "Daraa · Historical map of urban expansion, 1943–2020",
+   "captions": {
+    "درعا في حيّين: البلد القديمة جنوبًا، وحيّ المحطة شمالًا على سكة الحجاز.": "Daraa has two parts, the old town of Daraa al-Balad to the south and the station quarter to the north, on the Hejaz Railway.",
+    "الحيّان يتصلان، والبناء يمتد بينهما وحولهما.": "The two parts join up, and building spreads between and around them.",
+    "البناء يتسع قليلًا جنوب غرب درعا البلد.": "Building grows a little south-west of Daraa al-Balad.",
+    "البناء يمتد شمالًا نحو حي المطار.": "Building spreads north towards the al-Matar quarter.",
+    "ضاحية درعا تتسع في الشمال الغربي.": "The Daraa suburb grows in the north-west.",
+    "النمو قليل، ومنه بناء جديد شرقًا نحو النعيمة.": "Growth is small, including new building to the east towards al-Naimah."
+   },
+   "names": {
+    "درعا البلد": "Daraa al-Balad",
+    "بين الحيّين": "Between the two parts",
+    "جنوب غرب درعا البلد": "South-west of Daraa al-Balad",
+    "قرب حي المطار": "Near al-Matar",
+    "ضاحية درعا": "Daraa suburb",
+    "نحو النعيمة": "Towards al-Naimah"
+   },
+   "landmarks": {
+    "محطة الحجاز القديمة": "Old Hejaz Railway Station",
+    "سد درعا": "Daraa Dam",
+    "متحف درعا": "Daraa Museum"
+   }
+  },
+  "suwayda-expansion": {
+   "title": "Suwayda · Historical map of urban expansion, 1975–2020",
+   "captions": {
+    "المدينة على السفح الغربي لجبل العرب.": "The city lies on the western slope of Jabal al-Arab.",
+    "البناء يتسع قليلًا في بلدة قنوات شمال شرق المدينة.": "Building grows a little in the town of Qanawat, north-east of the city.",
+    "البناء يتسع شمالًا في رجم الزيتون.": "Building grows to the north, in Rajm al-Zeitoun.",
+    "البناء يتسع في الجنوب الشرقي باتجاه مصاد.": "Building grows in the south-east, towards Missad.",
+    "البناء يتسع جنوبًا على أطراف المدينة.": "Building grows to the south, on the edge of the city."
+   },
+   "names": {
+    "وسط المدينة": "City centre",
+    "قنوات": "Qanawat",
+    "رجم الزيتون": "Rajm al-Zeitoun",
+    "باتجاه مصاد": "Towards Missad",
+    "جنوب المدينة": "South of the city"
+   },
+   "landmarks": {
+    "متحف السويداء": "Suwayda National Museum"
+   }
+  },
+  "quneitra-expansion": {
+   "title": "Quneitra · Historical map of urban expansion, 1943–2020",
+   "captions": {
+    "القنيطرة عام 1943 بلدة على طريق دمشق. هُدمت عام 1974، فلا تظهر في صور الأقمار الصناعية بعد ذلك.": "In 1943, Quneitra was a town on the road to Damascus. It was demolished in 1974, so it does not appear in later satellite images.",
+    "هُدمت القنيطرة عام 1974 ولم يبقَ منها إلا حدودها. البناء القليل هنا في خان أرنبة.": "Quneitra was demolished in 1974, and only its outline remains. The little building here is in Khan Arnabah.",
+    "النمو قليل، وأكبر بلدة قريبة هي خان أرنبة.": "Growth is small, and the largest nearby town is Khan Arnabah.",
+    "مدينة البعث تُبنى منذ عام 1986 مركزًا إداريًا للمحافظة.": "Madinat al-Baath is built from 1986 as the governorate's administrative centre.",
+    "خان أرنبة تتسع على الطريق إلى دمشق.": "Khan Arnabah grows along the road to Damascus.",
+    "مدينة البعث تتسع، وتُعرف اليوم باسم مدينة السلام.": "Madinat al-Baath grows, and it is known today as Madinat al-Salam."
+   },
+   "names": {
+    "القنيطرة القديمة": "Old Quneitra",
+    "خان أرنبة": "Khan Arnabah",
+    "مدينة البعث": "Madinat al-Baath",
+    "مدينة السلام": "Madinat al-Salam"
+   },
+   "landmarks": {
+    "كنيسة القديس جاورجيوس": "St George's Church",
+    "المشفى الوطني": "National Hospital"
+   }
+  }
+ }
+}

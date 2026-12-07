@@ -1,0 +1,214 @@
+{
+  "title": "اللاذقية · خريطة تاريخية للتوسع العمراني 1941–2020",
+  "lat": 35.5297,
+  "lon": 35.8005,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1941: Levant 1:50,000 sheet Lattaquié (1941 edition, DR 444), National Library of Australia · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1941.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1941:",
+      "caption": "اللاذقية بلدة على الساحل حول مرفئها، تحيط بها البساتين.",
+      "xKm": -2.12,
+      "zKm": 1.36,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1941–1975:",
+      "caption": "المدينة تتسع شمالًا وشرقًا على حساب البساتين.",
+      "xKm": -0.95,
+      "zKm": -0.03,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع قليلًا نحو الشمال في حي الدعتور.",
+      "xKm": -0.81,
+      "zKm": -2.91,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يتجه شرقًا على الطريق نحو قرية الشير.",
+      "xKm": 4.27,
+      "zKm": -0.62,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يملأ الأرض بين المدينة وسنجوان في الشمال الشرقي.",
+      "xKm": 1.34,
+      "zKm": -2.46,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يقترب شرقًا من قرية ستخريس.",
+      "xKm": 5.59,
+      "zKm": -1.6,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1941:",
+      "name": "البلدة القديمة",
+      "caption": "اللاذقية بلدة على الساحل حول مرفئها، تحيط بها البساتين.",
+      "xKm": -2.12,
+      "zKm": 1.36,
+      "era": "1941"
+    },
+    {
+      "year": "1941–1975:",
+      "name": "شمال البلدة القديمة",
+      "caption": "المدينة تتسع شمالًا وشرقًا على حساب البساتين.",
+      "xKm": -0.95,
+      "zKm": -0.03,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "الدعتور",
+      "caption": "البناء يتسع قليلًا نحو الشمال في حي الدعتور.",
+      "xKm": -0.81,
+      "zKm": -2.91,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "قرب الشير",
+      "caption": "البناء يتجه شرقًا على الطريق نحو قرية الشير.",
+      "xKm": 4.27,
+      "zKm": -0.62,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "قرب سنجوان",
+      "caption": "البناء يملأ الأرض بين المدينة وسنجوان في الشمال الشرقي.",
+      "xKm": 1.34,
+      "zKm": -2.46,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "قرب ستخريس",
+      "caption": "البناء يقترب شرقًا من قرية ستخريس.",
+      "xKm": 5.59,
+      "zKm": -1.6,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 15.0,
+    "1985": 16.0,
+    "2000": 20.3,
+    "2010": 23.7,
+    "2020": 26.4
+  },
+  "landmarks": [
+    {
+      "name": "كنيسة اللاتين",
+      "year": 1933,
+      "xKm": -2.31,
+      "zKm": 1.68,
+      "atEvent": 0,
+      "era": "1941",
+      "kind": "church"
+    },
+    {
+      "name": "مرفأ اللاذقية",
+      "year": 1951,
+      "xKm": -2.75,
+      "zKm": 0.69,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "port (harbour); not one of the listed kinds"
+    },
+    {
+      "name": "محطة قطار اللاذقية",
+      "year": 1975,
+      "xKm": -1.19,
+      "zKm": 1.53,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "railway station"
+    },
+    {
+      "name": "الملعب البلدي",
+      "year": 1978,
+      "xKm": -1.39,
+      "zKm": 0.23,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "stadium"
+    },
+    {
+      "name": "المدينة الرياضية",
+      "year": 1987,
+      "xKm": -5.05,
+      "zKm": -3.42,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "sports complex / stadium"
+    }
+  ]
+}

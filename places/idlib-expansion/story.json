@@ -1,0 +1,198 @@
+{
+  "title": "إدلب · خريطة تاريخية للتوسع العمراني 1943–2020",
+  "lat": 35.9284,
+  "lon": 36.636,
+  "halfKm": 5.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1943: Levant 1:50,000 sheet Idlib (air photos Feb 1943, FFL print Dec 1944), National Library of Australia · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2016-08 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1943.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1943:",
+      "caption": "إدلب بلدة صغيرة داخل طريق دائري مثمّن، تحيط بها البساتين.",
+      "xKm": -0.33,
+      "zKm": -0.55,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1943–1975:",
+      "caption": "المدينة تخرج من طريقها الدائري القديم إلى السهل الزراعي حولها.",
+      "xKm": 0.58,
+      "zKm": 0.39,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "النمو في هذه الفترة قليل، وأكثره في الطرف الشرقي.",
+      "xKm": 1.6,
+      "zKm": 0.43,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يملأ الطرف الشرقي حول المنطقة الصناعية.",
+      "xKm": 1.62,
+      "zKm": 0.35,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "حي مساكن المعلمين يتسع جنوب المدينة.",
+      "xKm": 0.13,
+      "zKm": 0.88,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء الجديد في هذه البيانات قليل، وأكثره في حي البقعة شمالًا.",
+      "xKm": -0.44,
+      "zKm": -1.64,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1943:",
+      "name": "البلدة القديمة",
+      "caption": "إدلب بلدة صغيرة داخل طريق دائري مثمّن، تحيط بها البساتين.",
+      "xKm": -0.33,
+      "zKm": -0.55,
+      "era": "1943"
+    },
+    {
+      "year": "1943–1975:",
+      "name": "خارج الطريق الدائري",
+      "caption": "المدينة تخرج من طريقها الدائري القديم إلى السهل الزراعي حولها.",
+      "xKm": 0.58,
+      "zKm": 0.39,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "الطرف الشرقي",
+      "caption": "النمو في هذه الفترة قليل، وأكثره في الطرف الشرقي.",
+      "xKm": 1.6,
+      "zKm": 0.43,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "المنطقة الصناعية",
+      "caption": "البناء يملأ الطرف الشرقي حول المنطقة الصناعية.",
+      "xKm": 1.62,
+      "zKm": 0.35,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "مساكن المعلمين",
+      "caption": "حي مساكن المعلمين يتسع جنوب المدينة.",
+      "xKm": 0.13,
+      "zKm": 0.88,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "البقعة",
+      "caption": "البناء الجديد في هذه البيانات قليل، وأكثره في حي البقعة شمالًا.",
+      "xKm": -0.44,
+      "zKm": -1.64,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 3.6,
+    "1985": 3.9,
+    "2000": 5.0,
+    "2010": 6.0,
+    "2020": 6.4
+  },
+  "landmarks": [
+    {
+      "name": "ملعب إدلب البلدي",
+      "year": 1985,
+      "xKm": -1.05,
+      "zKm": -1.0,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "stadium"
+    },
+    {
+      "name": "متحف إدلب",
+      "year": 1989,
+      "xKm": 0.52,
+      "zKm": -0.51,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "museum"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20160801",
+    "dateLabel": "آب 2016",
+    "counts": {
+      "D": 278,
+      "S": 353,
+      "M": 636
+    },
+    "total": 1267
+  }
+}

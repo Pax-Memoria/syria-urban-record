@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Syria Urban Record: A historical map of urban expansion, 1906–2020"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-06"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/Pax-Memoria/syria-urban-record"
+url: "https://paxmemoria.org/syria-urban-record/"
+authors:
+  - family-names: "Al Jaloud"
+    given-names: "Abdulrahman"
+    affiliation: "Pax Memoria"
+abstract: >-
+  Syria Urban Record brings together, in one place, what is documented about the growth of fourteen Syrian cities, namely the governorate centres and Douma. For each city, a square of 15 × 15 km or 10 × 10 km around its centre shows where the city grew in each period.
+keywords:
+  - "Syria"
+  - "urban expansion"
+  - "urban growth"
+  - "reconstruction"
+  - "built-up area"
+  - "GHSL"
+  - "historical maps"
+  - "building damage"
+  - "UNOSAT"
+  - "Damascus"
+  - "Aleppo"
+  - "Homs"
+  - "Hama"
+  - "Latakia"
+  - "Tartus"
+  - "Idlib"
+  - "Raqqa"
+  - "Hasakah"
+  - "Daraa"
+  - "Suwayda"
+  - "Quneitra"
+  - "Douma"
+  - "Deir ez-Zor"
+  - "open data"
+  - "GIS"

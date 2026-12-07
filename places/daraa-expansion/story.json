@@ -1,0 +1,207 @@
+{
+  "title": "درعا · خريطة تاريخية للتوسع العمراني 1943–2020",
+  "lat": 32.6203,
+  "lon": 36.1057,
+  "halfKm": 5.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1943: Levant 1:50,000 sheet Deraa (FFL, 1943), Wikimedia Commons · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2017-02 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1943.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1943:",
+      "caption": "درعا في حيّين: البلد القديمة جنوبًا، وحيّ المحطة شمالًا على سكة الحجاز.",
+      "xKm": -0.44,
+      "zKm": 0.87,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1943–1975:",
+      "caption": "الحيّان يتصلان، والبناء يمتد بينهما وحولهما.",
+      "xKm": 0.06,
+      "zKm": 0.14,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع قليلًا جنوب غرب درعا البلد.",
+      "xKm": -1.33,
+      "zKm": 1.89,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يمتد شمالًا نحو حي المطار.",
+      "xKm": 0.25,
+      "zKm": -1.83,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "ضاحية درعا تتسع في الشمال الغربي.",
+      "xKm": -2.74,
+      "zKm": -2.19,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "النمو قليل، ومنه بناء جديد شرقًا نحو النعيمة.",
+      "xKm": 3.28,
+      "zKm": -1.19,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1943:",
+      "name": "درعا البلد",
+      "caption": "درعا في حيّين: البلد القديمة جنوبًا، وحيّ المحطة شمالًا على سكة الحجاز.",
+      "xKm": -0.44,
+      "zKm": 0.87,
+      "era": "1943"
+    },
+    {
+      "year": "1943–1975:",
+      "name": "بين الحيّين",
+      "caption": "الحيّان يتصلان، والبناء يمتد بينهما وحولهما.",
+      "xKm": 0.06,
+      "zKm": 0.14,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "جنوب غرب درعا البلد",
+      "caption": "البناء يتسع قليلًا جنوب غرب درعا البلد.",
+      "xKm": -1.33,
+      "zKm": 1.89,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "قرب حي المطار",
+      "caption": "البناء يمتد شمالًا نحو حي المطار.",
+      "xKm": 0.25,
+      "zKm": -1.83,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "ضاحية درعا",
+      "caption": "ضاحية درعا تتسع في الشمال الغربي.",
+      "xKm": -2.74,
+      "zKm": -2.19,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "نحو النعيمة",
+      "caption": "النمو قليل، ومنه بناء جديد شرقًا نحو النعيمة.",
+      "xKm": 3.28,
+      "zKm": -1.19,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 4.8,
+    "1985": 5.2,
+    "2000": 9.4,
+    "2010": 10.0,
+    "2020": 10.4
+  },
+  "landmarks": [
+    {
+      "name": "محطة الحجاز القديمة",
+      "year": 1903,
+      "xKm": 0.22,
+      "zKm": -0.52,
+      "atEvent": 0,
+      "era": "1943",
+      "kind": "railway station"
+    },
+    {
+      "name": "سد درعا",
+      "year": 1970,
+      "xKm": 0.57,
+      "zKm": 2.03,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "dam"
+    },
+    {
+      "name": "متحف درعا",
+      "year": 2005,
+      "xKm": 0.92,
+      "zKm": -0.48,
+      "atEvent": 4,
+      "era": "2010",
+      "kind": "museum"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20170207",
+    "dateLabel": "شباط 2017",
+    "counts": {
+      "D": 224,
+      "S": 498,
+      "M": 781
+    },
+    "total": 1503
+  }
+}

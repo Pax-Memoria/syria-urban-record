@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About the map and sources · Syria Urban Record</title>
+<style>
+@font-face{font-family:'Thmanyah Sans';src:url(pax/fonts/thmanyahsans-Regular.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Thmanyah Sans';src:url(pax/fonts/thmanyahsans-Bold.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Thmanyah Serif Display';src:url(pax/fonts/thmanyahserifdisplay-Bold.woff2) format('woff2');font-weight:700}
+body{margin:0;background:#10201E;color:#C7D2CE;font-family:'Thmanyah Sans',system-ui,sans-serif;line-height:1.7;font-size:17px}
+main{max-width:860px;margin:0 auto;padding:28px 22px 60px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:16px}
+header img{height:22px} header nav a{margin-right:16px}
+h1{font-family:'Thmanyah Serif Display','Thmanyah Sans',serif;font-size:34px;color:#F5F1E9;margin:0 0 6px}
+h2{font-size:20px;color:#F5F1E9;margin:34px 0 8px;border-bottom:1px solid #24403A;padding-bottom:6px}
+h2::before{content:'';display:inline-block;width:18px;height:2px;background:#EDA084;vertical-align:middle;margin-right:10px}
+a{color:#EDA084} li{margin:6px 0} .ar{direction:rtl;unicode-bidi:isolate}
+table{border-collapse:collapse;width:100%;font-size:15px;background:#172926} td,th{border-bottom:1px solid #24403A;padding:8px 10px;vertical-align:top;text-align:left} th{color:#8FAE9C;font-weight:700}
+.draft{font-size:14px;color:#8FAE9C} .kicker{color:#EDA084;font-size:15px;margin:0 0 4px} .byline{color:#8FAE9C;font-size:15px;margin:0 0 14px} .note{font-size:14px;color:#8FAE9C;border-left:2px solid #EDA084;padding-left:10px} .dl{columns:2;padding-left:20px} .dl li{margin:4px 0} .size{color:#8FAE9C;font-size:14px} .btn{display:inline-block;background:#EDA084;color:#10201E;font-weight:700;text-decoration:none;padding:8px 16px;border-radius:6px;margin:6px 0 10px}
+@media (max-width:520px){.dl{columns:1}}
+</style></head><body><main>
+<header><nav><a href="index.html?lang=en">Back to the gallery</a><a href="sources.html" lang="ar">العربية</a></nav><img src="pax/logo-white.png" alt="Pax Memoria"></header>
+<p class="kicker">Syria Urban Record · A historical map of urban expansion, 1906–2020</p>
+<h1>About the map and sources</h1>
+<p class="byline">Prepared by Abdulrahman Al Jaloud</p>
+<p>This page explains why we built the map and how we present it, and describes the data and how to download them. It then lists the sources of the data, maps, and texts in the 14 models, and explains the method and its limitations.</p>
+
+<h2>Why this map</h2>
+<p>The fall of the Syrian regime in December 2024 opened a new period that will be followed by wide-scale reconstruction, because destruction in many Syrian cities is severe. In the coming years, many decisions will be made about which neighbourhoods are restored, demolished, or rebuilt, and it is hard to judge these decisions without knowing what the cities looked like before and how they grew.</p>
+<p>This map brings together, in one place, what is documented about the growth of fourteen Syrian cities. It begins with old maps, the oldest from 1906, moves on to satellite data from 1975 to 2020, and ends with assessments of building damage up to 2017. Every figure on the map has a source and a date.</p>
+<p>The aim of this work is for the data to serve as an open, dated reference that researchers, journalists, organisations, and the people of these cities, ourselves included, can return to in order to compare what is built today with what stood before. The map does not assess any project or institution, and it does not describe the cities in December 2024 or later. It offers dated reference points that others can build on.</p>
+
+<h2>How we present it, and why</h2>
+<ul>
+<li>Each city is shown as an interactive 3D model, in which readers move between the years to see where the city grew in each period, with short texts, dated landmarks, and a damage layer where one exists. We chose this form because change is easy to see on a 3D map, even for readers who rarely read maps.</li>
+<li>A short film compares the built-up area of the fourteen cities, because the comparison is clearer when the cities are seen together.</li>
+<li>Each city has a short vertical clip made for phones and social media, because many readers come to these subjects from there.</li>
+<li>The data themselves are available to download, because publishing them allows others to check our work and reuse it in their own.</li>
+</ul>
+
+<h2>About the data and how to download them</h2>
+<p>Each city is a square of 15 × 15 km or 10 × 10 km around its centre, divided into a grid of 2048 × 2048 cells in EPSG:3857, the web map projection. Each city's package includes the files below.</p>
+<ul>
+<li>A GeoTIFF map shows the first year in which each cell appears as built-up in GHSL, from 1975 to 2020.</li>
+<li>A GeoTIFF map shows the built-up area as it appears on the old map, which we traced by hand after placing the old map. Hasakah, Raqqa, and Suwayda have no such map.</li>
+<li>A table gives the built-up area in square kilometres for each year.</li>
+<li>A table lists the landmarks with their year, position, and source, in CSV and GeoJSON.</li>
+<li>A table gives the number of destroyed, severely damaged, and moderately damaged structures, with the date of the images, for the nine cities that have assessments.</li>
+<li>A read-me file explains the contents, the licences, and how to cite the data, in Arabic and English.</li>
+</ul>
+<p>The packages do not include the scans of the old maps, because these are held by the institutions listed under Old maps below and can be downloaded from them.</p>
+<p><a class="btn" href="data/syria-urban-expansion-data.zip" download>Download the data for all fourteen cities (990 KB)</a></p>
+<p>Or download a package for a single city:</p>
+<ul class="dl">
+<li><a href="data/aleppo-expansion.zip" download>Aleppo</a> <span class="size">(144 KB)</span></li>
+<li><a href="data/homs-expansion.zip" download>Homs</a> <span class="size">(85 KB)</span></li>
+<li><a href="data/hama-expansion.zip" download>Hama</a> <span class="size">(82 KB)</span></li>
+<li><a href="data/latakia-expansion.zip" download>Latakia</a> <span class="size">(60 KB)</span></li>
+<li><a href="data/tartus-expansion.zip" download>Tartus</a> <span class="size">(58 KB)</span></li>
+<li><a href="data/idlib-expansion.zip" download>Idlib</a> <span class="size">(23 KB)</span></li>
+<li><a href="data/raqqa-expansion.zip" download>Raqqa</a> <span class="size">(48 KB)</span></li>
+<li><a href="data/hasakah-expansion.zip" download>Hasakah</a> <span class="size">(66 KB)</span></li>
+<li><a href="data/daraa-expansion.zip" download>Daraa</a> <span class="size">(43 KB)</span></li>
+<li><a href="data/suwayda-expansion.zip" download>Suwayda</a> <span class="size">(52 KB)</span></li>
+<li><a href="data/quneitra-expansion.zip" download>Quneitra</a> <span class="size">(18 KB)</span></li>
+<li><a href="data/douma-expansion.zip" download>Douma</a> <span class="size">(95 KB)</span></li>
+<li><a href="data/damascus-expansion.zip" download>Damascus</a> <span class="size">(156 KB)</span></li>
+<li><a href="data/deir-ez-zor-expansion.zip" download>Deir ez-Zor</a> <span class="size">(58 KB)</span></li>
+</ul>
+<p>GHSL data are licensed under CC BY 4.0, and the damage counts come from UNITAR-UNOSAT assessments licensed under CC BY-SA, so any work derived from them stays under the same licence. The layers traced from the old maps and the landmark tables are the work of Pax Memoria and are released under CC BY-SA 4.0. Please cite the data as follows: Abdulrahman Al Jaloud, Pax Memoria, "Syria Urban Record: A historical map of urban expansion, 1906–2020", 2026, based on GHSL and UNITAR-UNOSAT.</p>
+
+<h2>Data sources</h2>
+<ul>
+<li>The built-up areas from 1975 to 2020 come from GHSL, GHS-BUILT-S R2023A, by the European Commission's Joint Research Centre, at a resolution of 3 arc-seconds, or about 90 metres. The licence is CC BY 4.0. <a href="https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php">Data page</a>.</li>
+<li>The modern map is OpenTopoMap, © OpenStreetMap contributors, licensed under CC-BY-SA. <a href="https://opentopomap.org">opentopomap.org</a>.</li>
+<li>The terrain comes from AWS Terrain Tiles in terrarium format, which in Syria are based on SRTM data. <a href="https://registry.opendata.aws/terrain-tiles/">Data page</a>.</li>
+<li>The governorate boundaries come from geoBoundaries, based on the UN Cartographic Section and OCHA, licensed under CC BY 3.0 IGO. <a href="https://www.geoboundaries.org">geoboundaries.org</a>.</li>
+<li>The names of neighbourhoods and villages come from OpenStreetMap, through the Nominatim and Overpass services.</li>
+<li>The building damage comes from UNITAR-UNOSAT satellite assessments, licensed under CC BY-SA, through <a href="https://data.humdata.org/organization/unosat">HDX</a>. Each city uses the latest full assessment available, namely Homs in April 2014, Damascus and Douma in April 2016, Hama in June–July 2016, Idlib in August 2016, Aleppo in September 2016, Daraa in February 2017, Raqqa in October 2017, and Deir ez-Zor in November 2017. The damage layer on this site is a derived work under the same licence.</li>
+<li>For the landmarks, we gathered well-known sites in each city with their year and position, checked each one a second time, and kept only those with a source. The source of each landmark is given in the landmark table in the data package. We left out three stadiums with reported use for detention during the war, namely Abbasiyyin Stadium in Damascus, the Municipal Stadium in Daraa, and the Municipal Stadium in Raqqa.</li>
+<li>The 3D template is Paper Terrain by Alexander Chen, licensed under MIT, and the Three.js library, licensed under MIT.</li>
+</ul>
+
+<h2>Old maps</h2>
+<ul>
+<li>Damascus 1906 is the "Damascus" plan at 1:34,000 in Baedeker's "Palestine and Syria", fourth edition, Leipzig 1906. The digital copy is on the Internet Archive, <a href="https://archive.org/details/palestinesyriawi01karl">palestinesyriawi01karl</a>. Public domain.</li>
+<li>Deir ez-Zor 1942 is the "Deir ez-Zor" plan at 1:10,000 by the Geographic Service of the Free French Forces, May 1942 edition, held by the National Library of France and available on <a href="https://commons.wikimedia.org/wiki/File:Deir-ez-Zor_-_btv1b53174936c.jpg">Wikimedia Commons</a>. Public domain.</li>
+<li>Aleppo 1942 is the "Alep" sheet at 1:50,000 from the Levant series, Free French Forces edition of August 1942, held by the National Library of Australia and available on the <a href="https://archive.org/details/levant50k">Internet Archive</a>.</li>
+<li>Douma 1937 is the "Damas-Nord" sheet at 1:50,000 from the Levant series, surveyed in 1937 and printed by the Free French Forces in 1942, held by the National Library of Australia.</li>
+<li>Hama 1937 is the "Hama" plan at 1:10,000, based on the 1937 cadastral survey, September 1941 edition, held by the National Library of France and available on Wikimedia Commons.</li>
+<li>Latakia 1941 is the "Lattaquié" sheet at 1:50,000 from the Levant series, 1941 edition, held by the National Library of Australia and available on the <a href="https://archive.org/details/levant50k">Internet Archive</a>.</li>
+<li>Tartus 1942 is the "Tartous" sheet at 1:50,000 from the Levant series, from air photos taken in April 1942 and printed in June 1943, held by the National Library of Australia.</li>
+<li>Idlib 1943 is the "Idlib" sheet at 1:50,000 from the Levant series, from air photos taken in February 1943 and printed in December 1944, held by the National Library of Australia.</li>
+<li>Daraa 1943 is the "Deraa" sheet at 1:50,000 from the Levant series, Free French Forces 1943, available on <a href="https://commons.wikimedia.org/wiki/File:French_Service_g%C3%A9ographique_de_l%27arm%C3%A9e,_Deraa_(FL78830625_3801974).jpg">Wikimedia Commons</a>. Public domain.</li>
+<li>Quneitra 1943 is the "Qnaitra" sheet at 1:50,000 from the Levant series, February 1943, available on <a href="https://commons.wikimedia.org/wiki/File:Qnaitra_(FL79324169_3804727).jpg">Wikimedia Commons</a>. Public domain.</li>
+<li>Homs 1944 is the "Homs" plan at 1:10,000, based on the cadastre as revised in 1944, May 1945 edition, held by the National Library of France and available on Wikimedia Commons.</li>
+<li>The Homs and Hama plans cover only the city, not the villages around it. The Aleppo sheet ends about 3.5 km south of the northern edge of the map, so the northern strip does not appear before 1975. In Latakia, only the city and the villages shown on the 1941 sheet were drawn, and the southern strip of the map, which holds a few small villages, starts in 1975.</li>
+<li>Quneitra was demolished in 1974, so only its outline appears after that date. Satellite images taken after 1974 do not show it, and the 1943 sheet is what records its place and size.</li>
+<li>Three cities start in 1975, namely Hasakah, Raqqa, and Suwayda, because we found no earlier maps of them at 1:50,000 or larger.</li>
+</ul>
+
+<h2>Sources for the texts</h2>
+<table>
+<tr><th>Model</th><th>Text</th><th>Source</th></tr>
+<tr><td>Damascus</td><td>Écochard's master plan of 1968.</td><td>Archnet, "1968 Master Plan for Damascus".</td></tr>
+<tr><td>Damascus</td><td>Informal housing and the Ish al-Warwar quarter.</td><td>Enab Baladi, "Has Syrian regime government contributed to creating informal housing areas in Damascus?", 2020.</td></tr>
+<tr><td>Damascus</td><td>Growth along the Barada valley and the Dummar suburb.</td><td>Wikipedia, "Damascus".</td></tr>
+<tr><td>Damascus</td><td>The growth of Jaramana after 2003, as Iraqi refugees arrived.</td><td>Wikipedia, "Jaramana", and Roussel, "Jeramana, next to Damascus", HAL halshs-01280513.</td></tr>
+<tr><td>Deir ez-Zor</td><td>The suspension bridge built by the French.</td><td>The 1942 plan, Wikipedia, "Deir ez-Zor suspension bridge", and Structurae.</td></tr>
+<tr><td>Quneitra</td><td>The founding of Madinat al-Baath in 1986, known today as Madinat al-Salam.</td><td>Wikipedia, <a href="https://en.wikipedia.org/wiki/Madinat_al-Baath">"Madinat al-Baath"</a>. The founding year has not been checked against an independent source.</td></tr>
+<tr><td>All models</td><td>Where the city grew in each period, and the names of neighbourhoods.</td><td>GHSL for the periods, and OpenStreetMap for the names.</td></tr>
+</table>
+
+<h2>Method</h2>
+<ul>
+<li>A cell counts as built-up when it holds at least 1,500 square metres of building, or about 21% of the cell. The layers are cumulative, so a cell that has been built stays built in the following periods.</li>
+<li>Older building appears in shades of green, with the darkest for the oldest, and new building in each period appears in coral.</li>
+<li>Each text is placed on the largest cluster of new building in that period within the governorate boundary, and then named after the nearest neighbourhood or village in OpenStreetMap.</li>
+<li>The GHSL years 2025 and 2030 are not used, because they are projections and not observations.</li>
+<li>The built-up area shown in the models and in the comparison film is the total of GHSL built-up cells inside each city's map square, not the area of the city as an administrative unit. The square is 15 × 15 km in Damascus, Aleppo, Homs, Hama, Raqqa, Latakia, and Suwayda, and 10 × 10 km in the other cities, and it may include nearby towns. For this reason, the figures are better for comparing one city's growth between periods than for comparing two cities with different squares.</li>
+<li>Between two GHSL years, the figure in the film is a straight-line estimate between the two values, so it is an approximation for the years in between and not an observation.</li>
+<li>In the comparison film, the cities are ordered by their built-up area in 2020. The growth rate is not given when the built-up area in 1975 is under 2 km², as in Quneitra, because the rate becomes very large when it starts from a small number.</li>
+</ul>
+
+<h2>Limitations</h2>
+<ul>
+<li>GHSL ends in 2020, and the damage assessments end in 2017 and do not cover the earthquake of February 2023. For this reason, the map does not describe the cities in December 2024 or later, and everything it shows carries the date of its source.</li>
+<li>GHSL data do not record destruction, so neighbourhoods destroyed after 2011 still appear as built-up. For this reason, the texts describe growth only.</li>
+<li>The damage layer shows what UNOSAT analysts saw in images from a single date for each city, and only within the areas they analysed. No points does not mean no damage. These data hold no published assessments for Tartus, Hasakah, Suwayda, Quneitra, or Latakia, so the layer does not appear for them. Dense informal neighbourhoods may not appear in GHSL even though they carry damage points, as in Hama.</li>
+<li>The 1975 data are less accurate because they come from older Landsat images, and they may slightly overstate the built-up area.</li>
+<li>Some cities show little growth in some periods, such as Idlib and Daraa, and the texts say so.</li>
+<li>The names of neighbourhoods are approximate, and some are the name of the village nearest to the point.</li>
+<li>Damage is counted in structures and not in homes, and one structure may hold several homes.</li>
+<li>We traced the built-up area on the old maps by hand, so its edges are approximate. The old maps range in scale from 1:10,000 to 1:50,000, so the level of detail differs from one city to another.</li>
+<li>The years of the landmarks come from published sources, and some are disputed. One example is the Siyasiyah Bridge in Deir ez-Zor, which sources date to 1967 or 1980, and the map shows 1980.</li>
+<li>The comparison film and the reels are in Arabic only.</li>
+</ul>
+<p class="draft">The English text is a translation of the Arabic original. If the two differ, the Arabic version applies.</p>
+</main></body></html>

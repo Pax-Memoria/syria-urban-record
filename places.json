@@ -1,0 +1,131 @@
+{
+  "defaultId": "damascus-expansion",
+  "places": [
+    {
+      "id": "damascus-expansion",
+      "title": "دمشق · خريطة تاريخية للتوسع العمراني 1906–2020",
+      "halfKm": 7.5,
+      "lat": 33.515,
+      "lon": 36.285,
+      "hasPreview": true,
+      "maxElev": 1.2314
+    },
+    {
+      "id": "aleppo-expansion",
+      "title": "حلب · خريطة تاريخية للتوسع العمراني 1942–2020",
+      "halfKm": 7.5,
+      "lat": 36.2146,
+      "lon": 37.1559,
+      "maxElev": 0.5266,
+      "hasPreview": true
+    },
+    {
+      "id": "douma-expansion",
+      "title": "دوما · خريطة تاريخية للتوسع العمراني 1937–2020",
+      "halfKm": 5.0,
+      "lat": 33.572,
+      "lon": 36.402,
+      "maxElev": 1.3843,
+      "hasPreview": true
+    },
+    {
+      "id": "homs-expansion",
+      "title": "حمص · خريطة تاريخية للتوسع العمراني 1944–2020",
+      "halfKm": 7.5,
+      "lat": 34.7245,
+      "lon": 36.7249,
+      "maxElev": 0.6667,
+      "hasPreview": true
+    },
+    {
+      "id": "hama-expansion",
+      "title": "حماة · خريطة تاريخية للتوسع العمراني 1937–2020",
+      "halfKm": 7.5,
+      "lat": 35.1332,
+      "lon": 36.7578,
+      "maxElev": 0.9618,
+      "hasPreview": true
+    },
+    {
+      "id": "latakia-expansion",
+      "title": "اللاذقية · خريطة تاريخية للتوسع العمراني 1941–2020",
+      "halfKm": 7.5,
+      "lat": 35.5297,
+      "lon": 35.8005,
+      "maxElev": 0.5603,
+      "hasPreview": true
+    },
+    {
+      "id": "idlib-expansion",
+      "title": "إدلب · خريطة تاريخية للتوسع العمراني 1943–2020",
+      "halfKm": 5.0,
+      "lat": 35.9284,
+      "lon": 36.636,
+      "maxElev": 1.0705,
+      "hasPreview": true
+    },
+    {
+      "id": "hasakah-expansion",
+      "title": "الحسكة · خريطة تاريخية للتوسع العمراني 1975–2020",
+      "halfKm": 5.0,
+      "lat": 36.504,
+      "lon": 40.7436,
+      "maxElev": 0.2901,
+      "hasPreview": true
+    },
+    {
+      "id": "deir-ez-zor-expansion",
+      "title": "دير الزور · خريطة تاريخية للتوسع العمراني 1942–2020",
+      "halfKm": 5.0,
+      "lat": 35.335,
+      "lon": 40.145,
+      "hasPreview": true,
+      "maxElev": 0.3999
+    },
+    {
+      "id": "tartus-expansion",
+      "title": "طرطوس · خريطة تاريخية للتوسع العمراني 1942–2020",
+      "halfKm": 5.0,
+      "lat": 34.8871,
+      "lon": 35.8978,
+      "maxElev": 0.9947,
+      "hasPreview": true
+    },
+    {
+      "id": "raqqa-expansion",
+      "title": "الرقة · خريطة تاريخية للتوسع العمراني 1975–2020",
+      "halfKm": 7.5,
+      "lat": 35.9525,
+      "lon": 39.0094,
+      "maxElev": 0.3999,
+      "hasPreview": true
+    },
+    {
+      "id": "daraa-expansion",
+      "title": "درعا · خريطة تاريخية للتوسع العمراني 1943–2020",
+      "halfKm": 5.0,
+      "lat": 32.6203,
+      "lon": 36.1057,
+      "maxElev": 0.7907,
+      "hasPreview": true
+    },
+    {
+      "id": "suwayda-expansion",
+      "title": "السويداء · خريطة تاريخية للتوسع العمراني 1975–2020",
+      "halfKm": 7.5,
+      "lat": 32.7071,
+      "lon": 36.5763,
+      "maxElev": 1.3979,
+      "hasPreview": true
+    },
+    {
+      "id": "quneitra-expansion",
+      "title": "القنيطرة · خريطة تاريخية للتوسع العمراني 1943–2020",
+      "halfKm": 5.0,
+      "lat": 33.15,
+      "lon": 35.85,
+      "maxElev": 1.1967,
+      "hasPreview": true
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "title": "حمص · خريطة تاريخية للتوسع العمراني 1944–2020",
+  "lat": 34.7245,
+  "lon": 36.7249,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1944: FFL plan Homs 1:10,000 (cadastre revised 1944, printed May 1945), BnF via Wikimedia Commons · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2014-04 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1944.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1944:",
+      "caption": "حمص حول قلعتها وأحيائها القديمة. خريطة 1944 تغطي المدينة وحدها، لا القرى حولها.",
+      "xKm": -1.05,
+      "zKm": -0.79,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1944–1975:",
+      "caption": "المدينة تتسع حول نواتها القديمة في كل الاتجاهات.",
+      "xKm": 0.1,
+      "zKm": -1.19,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع شرقًا نحو بلدة فيروزة.",
+      "xKm": 2.87,
+      "zKm": 2.12,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "ضاحية الوليد وحي وادي الذهب يتسعان جنوب المدينة.",
+      "xKm": 0.47,
+      "zKm": 2.68,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يتسع شرقًا بين المدينة وبلدة زيدل.",
+      "xKm": 2.71,
+      "zKm": -0.98,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "مشاريع السكن الشبابي تقوم في الجنوب الغربي قرب قرية الضبية.",
+      "xKm": -2.7,
+      "zKm": 3.21,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1944:",
+      "name": "وسط المدينة",
+      "caption": "حمص حول قلعتها وأحيائها القديمة. خريطة 1944 تغطي المدينة وحدها، لا القرى حولها.",
+      "xKm": -1.05,
+      "zKm": -0.79,
+      "era": "1944"
+    },
+    {
+      "year": "1944–1975:",
+      "name": "أطراف المدينة",
+      "caption": "المدينة تتسع حول نواتها القديمة في كل الاتجاهات.",
+      "xKm": 0.1,
+      "zKm": -1.19,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "قرب فيروزة",
+      "caption": "البناء يتسع شرقًا نحو بلدة فيروزة.",
+      "xKm": 2.87,
+      "zKm": 2.12,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "وادي الذهب",
+      "caption": "ضاحية الوليد وحي وادي الذهب يتسعان جنوب المدينة.",
+      "xKm": 0.47,
+      "zKm": 2.68,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "بين حمص وزيدل",
+      "caption": "البناء يتسع شرقًا بين المدينة وبلدة زيدل.",
+      "xKm": 2.71,
+      "zKm": -0.98,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "السكن الشبابي",
+      "caption": "مشاريع السكن الشبابي تقوم في الجنوب الغربي قرب قرية الضبية.",
+      "xKm": -2.7,
+      "zKm": 3.21,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 25.3,
+    "1985": 27.1,
+    "2000": 33.7,
+    "2010": 39.6,
+    "2020": 42.5
+  },
+  "landmarks": [
+    {
+      "name": "جامع خالد بن الوليد",
+      "year": 1912,
+      "xKm": -0.85,
+      "zKm": -1.38,
+      "atEvent": 0,
+      "era": "1944",
+      "kind": "major mosque"
+    },
+    {
+      "name": "الساعة القديمة",
+      "year": 1923,
+      "xKm": -1.03,
+      "zKm": -0.88,
+      "atEvent": 0,
+      "era": "1944",
+      "kind": "clock tower (civic monument)"
+    },
+    {
+      "name": "ملعب خالد بن الوليد",
+      "year": 1960,
+      "xKm": -2.46,
+      "zKm": -0.56,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "stadium"
+    },
+    {
+      "name": "الساعة الجديدة",
+      "year": 1959,
+      "xKm": -1.41,
+      "zKm": -0.7,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "clock tower (civic monument)"
+    },
+    {
+      "name": "جامعة حمص",
+      "year": 1979,
+      "xKm": -1.68,
+      "zKm": 1.55,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "university campus"
+    },
+    {
+      "name": "ملعب بابا عمرو",
+      "year": 2000,
+      "xKm": -3.3,
+      "zKm": 0.92,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "stadium"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20140421",
+    "dateLabel": "نيسان 2014",
+    "counts": {
+      "D": 3082,
+      "S": 5750,
+      "M": 4946
+    },
+    "total": 13778
+  }
+}

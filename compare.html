@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مقارنة · السجل العمراني لسوريا</title>
+<style>
+@font-face{font-family:'GS';src:url(pax/fonts/thmanyahsans-Medium.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'GS';src:url(pax/fonts/thmanyahsans-Bold.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'GSM';src:url(pax/fonts/thmanyahsans-Regular.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'GSD';src:url(pax/fonts/thmanyahserifdisplay-Bold.woff2) format('woff2');font-weight:700}
+html,body{margin:0;height:100%;background:#10201E;color:#C7D2CE;font-family:'GS',system-ui,sans-serif}
+.wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+canvas{height:calc(100% - 64px);aspect-ratio:9/16;max-width:100%;background:#10201E;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+nav{display:flex;gap:18px;font-size:15px} a,button{color:#EDA084;background:none;border:0;font:inherit;cursor:pointer;text-decoration:underline}
+</style></head><body><div class="wrap">
+<nav><a href="index.html">العودة إلى المعرض</a><button id="replay">إعادة التشغيل</button><a href="sources.html">عن الخريطة</a></nav>
+<canvas id="cv" width="1080" height="1920"></canvas>
+</div>
+<script type="module">
+// Comparison film: built-up area in each governorate centre, 1975 to 2020, inside each city's map square.
+// Live: plays in the page. ?export=1: renders a frame-exact 30 fps MP4 with WebCodecs and downloads it.
+const DUR = 31.0, FPS = 30, W = 1080, H = 1920;
+const cv = document.getElementById('cv'), g = cv.getContext('2d');
+const data = await (await fetch('compare.json')).json();
+const C = data.cities;   // sorted by 2020 area, largest first
+const logo = await new Promise(r => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = 'pax/logo-white.png'; });
+await document.fonts.load('500 30px GS'); await document.fonts.load('700 60px GSD'); await document.fonts.load('400 30px GSM');
+
+const clamp01 = x => Math.max(0, Math.min(1, x));
+const ss = (a, b, x) => { const u = clamp01((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+const EP = [1975, 1985, 2000, 2010, 2020];
+// year curve: epochs reached at these times, short holds between
+const YK = [[4.0, 1975], [7.0, 1985], [7.6, 1985], [11.0, 2000], [11.6, 2000], [14.6, 2010], [15.2, 2010], [18.2, 2020]];
+const yearAt = t => {
+  if (t <= YK[0][0]) return 1975;
+  for (let i = 0; i < YK.length - 1; i++) {
+    const [t0, y0] = YK[i], [t1, y1] = YK[i + 1];
+    if (t <= t1) return y0 === y1 ? y0 : y0 + (y1 - y0) * ss(t0, t1, t);
+  }
+  return 2020;
+};
+const areaAt = (c, y) => {
+  const v = EP.map(e => c.km2[String(e)]);
+  if (y <= 1975) return v[0];
+  for (let i = 0; i < EP.length - 1; i++) if (y <= EP[i + 1]) return v[i] + (v[i + 1] - v[i]) * (y - EP[i]) / (EP[i + 1] - EP[i]);
+  return v[v.length - 1];
+};
+const ratio = c => c.km2['2020'] / c.km2['1975'];
+const ranked = C.filter(c => c.km2['1975'] >= 2);
+const rMin = Math.min(...ranked.map(ratio)), rMax = Math.max(...ranked.map(ratio));
+const fmt1 = x => (Math.round(x * 10) / 10).toFixed(1);
+const excluded = C.filter(c => c.km2['1975'] < 2).map(c => c.ar);
+const summary = `بلغت المساحة المبنية عام 2020 ما بين ${fmt1(Math.floor(rMin * 10) / 10)} و${fmt1(Math.ceil(rMax * 10) / 10)} ضعف مساحتها عام 1975 في كل المراكز${excluded.length ? '، عدا ' + excluded.join(' و') : ''}.`;
+const sq15 = C.filter(c => c.squareKm >= 15).map(c => c.ar), sq10 = C.filter(c => c.squareKm < 15).map(c => c.ar);
+const maxA = Math.max(...C.map(c => c.km2['2020']));
+
+function txt(s, x, y, font, color, align = 'right', dir = 'rtl') {
+  g.font = font; g.fillStyle = color; g.textAlign = align; g.direction = dir; g.fillText(s, x, y);
+}
+function wrap(s, maxW, font) {
+  g.font = font; const words = s.split(' '); const lines = []; let cur = '';
+  for (const w of words) { const t = cur ? cur + ' ' + w : w; if (g.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur); return lines;
+}
+
+function draw(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
+  g.fillStyle = '#10201E'; g.fillRect(0, 0, W, H);
+  const aIn = ss(0.2, 1.2, t);
+  if (logo) { g.globalAlpha = 0.92 * aIn; const lw = 300, lh = lw * logo.height / logo.width; g.drawImage(logo, (W - lw) / 2, 86, lw, lh); g.globalAlpha = 1; }
+  // title
+  const aT = ss(0.6, 1.8, t);
+  g.globalAlpha = aT; g.textBaseline = 'alphabetic';
+  txt('المساحة المبنية في مراكز', W - 80, 300, '700 64px GSD, GS, serif', '#F5F1E9');
+  txt('المحافظات السورية', W - 80, 382, '700 64px GSD, GS, serif', '#F5F1E9');
+  txt('بالكيلومتر المربع، داخل مربع الخريطة لكل مدينة', W - 80, 440, '500 28px GS, sans-serif', '#8FAE9C');
+  // year counter
+  const yr = yearAt(t);
+  g.globalAlpha = aT;
+  txt(String(Math.round(yr)), 80, 380, '400 120px GSM, GS, monospace', '#EDA084', 'left', 'ltr');
+  g.globalAlpha = 1;
+  // legend
+  const aL = ss(1.4, 2.4, t);
+  g.globalAlpha = aL;
+  g.fillStyle = '#42726E'; g.fillRect(W - 80 - 26, 482, 26, 18);
+  txt('مبني عام 1975', W - 80 - 38, 498, '500 24px GS, sans-serif', '#C7D2CE');
+  g.fillStyle = '#EDA084'; g.fillRect(W - 80 - 300, 482, 26, 18);
+  txt('أضيف حتى عام 2020', W - 80 - 312, 498, '500 24px GS, sans-serif', '#C7D2CE');
+  g.globalAlpha = 1;
+  // rows
+  const top = 560, rowH = 78, xName = W - 80, xBar0 = W - 300, barMaxW = xBar0 - 300;
+  C.forEach((c, i) => {
+    const y = top + i * rowH;
+    const a = ss(1.6 + i * 0.12, 2.4 + i * 0.12, t);
+    if (a <= 0.001) return;
+    g.globalAlpha = a;
+    txt(c.ar, xName, y + 34, '500 34px GS, sans-serif', '#F5F1E9');
+    const v75 = c.km2['1975'], v = areaAt(c, yr);
+    const w75 = barMaxW * v75 / maxA, wv = barMaxW * v / maxA;
+    g.fillStyle = '#42726E'; g.fillRect(xBar0 - w75, y + 8, w75, 34);
+    if (wv > w75) { g.fillStyle = '#EDA084'; g.fillRect(xBar0 - wv, y + 8, wv - w75, 34); }
+    txt(fmt1(v), xBar0 - wv - 14, y + 36, '400 30px GSM, GS, monospace', '#F5F1E9', 'right', 'ltr');
+    // growth factor once the year reaches 2020
+    const aX = ss(18.6, 19.6, t);
+    if (aX > 0.001) {
+      g.globalAlpha = a * aX;
+      const lbl = c.km2['1975'] >= 2 ? `×${fmt1(ratio(c))}` : '';
+      if (lbl) txt(lbl, 80, y + 36, '400 30px GSM, GS, monospace', '#EDA084', 'left', 'ltr');
+    }
+    g.globalAlpha = 1;
+  });
+  // summary and notes
+  const aS = ss(20.0, 21.2, t);
+  if (aS > 0.001) {
+    g.globalAlpha = aS;
+    const lines = wrap(summary, W - 160, '500 32px GS, sans-serif');
+    lines.forEach((ln, k) => txt(ln, W - 80, 1700 + k * 46, '500 32px GS, sans-serif', '#F5F1E9'));
+    g.globalAlpha = 1;
+  }
+  const aN = ss(22.0, 23.0, t);
+  if (aN > 0.001) {
+    g.globalAlpha = aN * 0.9;
+    const note = `المربع 15 × 15 كم في ${sq15.join(' و')}، و10 × 10 كم في ${sq10.join(' و')}. لا تُحسب النسبة حين تقل المساحة المبنية عام 1975 عن 2 كم².`;
+    const nl = wrap(note, W - 160, '500 22px GS, sans-serif');
+    nl.forEach((ln, k) => txt(ln, W - 80, 1800 + k * 32, '500 22px GS, sans-serif', '#8FAE9C'));
+    g.globalAlpha = 1;
+  }
+  // credit
+  g.globalAlpha = 0.85 * aIn;
+  txt('built-up: GHSL GHS-BUILT-S R2023A, EC JRC (CC BY 4.0)', W - 24, H - 18, '400 18px GSM, monospace', '#C7D2CE', 'right', 'ltr');
+  g.globalAlpha = 1;
+  const fo = ss(DUR - 1.0, DUR, t);
+  if (fo > 0.003) { g.fillStyle = `rgba(0,0,0,${fo.toFixed(3)})`; g.fillRect(0, 0, W, H); }
+}
+
+const params = new URLSearchParams(location.search);
+if (params.get('export') === '1') {
+  const { Muxer, ArrayBufferTarget } = await import('./vendor/mp4-muxer.min.js');
+  const target = new ArrayBufferTarget();
+  const muxer = new Muxer({ target, fastStart: 'in-memory', video: { codec: 'avc', width: W, height: H } });
+  let err = null;
+  const enc = new VideoEncoder({ output: (ch, meta) => muxer.addVideoChunk(ch, meta), error: e => { err = e; } });
+  const codecs = ['avc1.640033', 'avc1.64002a', 'avc1.4d0032', 'avc1.42002a'];
+  let cfg = null;
+  for (const codec of codecs) { const c = { codec, width: W, height: H, bitrate: 10_000_000, framerate: FPS, avc: { format: 'avc' } }; try { if ((await VideoEncoder.isConfigSupported(c)).supported) { cfg = c; break; } } catch {} }
+  enc.configure(cfg);
+  const N = Math.round(DUR * FPS);
+  for (let f = 0; f < N; f++) {
+    while (enc.encodeQueueSize > 8) await new Promise(r => setTimeout(r, 4));
+    draw(f / FPS);
+    const vf = new VideoFrame(cv, { timestamp: Math.round(f * 1e6 / FPS), duration: Math.round(1e6 / FPS) });
+    enc.encode(vf, { keyFrame: f % (FPS * 2) === 0 }); vf.close();
+    if (err) throw err;
+  }
+  await enc.flush(); enc.close(); muxer.finalize();
+  const blob = new Blob([target.buffer], { type: 'video/mp4' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'syria-compare_9x16_1080p.mp4'; document.body.appendChild(a); a.click();
+  window.__compareDone = true;
+} else if (params.get('t')) {
+  draw(Number(params.get('t')));   // still frame for checking
+} else {
+  let t0 = performance.now();
+  document.getElementById('replay').onclick = () => { t0 = performance.now(); };
+  const loop = now => { const t = Math.min(DUR - 1.05, (now - t0) / 1000); draw(t); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+</script>
+</body></html>

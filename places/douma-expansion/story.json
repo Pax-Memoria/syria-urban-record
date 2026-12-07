@@ -1,0 +1,189 @@
+{
+  "title": "دوما · خريطة تاريخية للتوسع العمراني 1937–2020",
+  "lat": 33.572,
+  "lon": 36.402,
+  "halfKm": 5.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1937: Levant 1:50,000 sheet Damas-Nord (survey 1937, FFL print 1942), National Library of Australia · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2016-04 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1937.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1937:",
+      "caption": "دوما بلدة بين بساتين الغوطة، وحولها قرى صغيرة منها حرستا وعربين ومسرابا.",
+      "xKm": 0.28,
+      "zKm": -0.02,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1937–1975:",
+      "caption": "دوما والقرى حولها تتسع حول أنويتها القديمة.",
+      "xKm": 0.28,
+      "zKm": -0.67,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "النمو قليل، وأكثره على أطراف دوما الشمالية.",
+      "xKm": 0.37,
+      "zKm": -0.89,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "بناء جديد يظهر في الشمال الغربي، وراء طريق دمشق حلب الدولي.",
+      "xKm": -3.26,
+      "zKm": -1.26,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يتسع في الطرف الشمالي الشرقي لدوما.",
+      "xKm": 0.8,
+      "zKm": -0.91,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يتسع جنوب دوما.",
+      "xKm": -0.02,
+      "zKm": 2.43,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1937:",
+      "name": "دوما",
+      "caption": "دوما بلدة بين بساتين الغوطة، وحولها قرى صغيرة منها حرستا وعربين ومسرابا.",
+      "xKm": 0.28,
+      "zKm": -0.02,
+      "era": "1937"
+    },
+    {
+      "year": "1937–1975:",
+      "name": "أطراف دوما",
+      "caption": "دوما والقرى حولها تتسع حول أنويتها القديمة.",
+      "xKm": 0.28,
+      "zKm": -0.67,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "شمال دوما",
+      "caption": "النمو قليل، وأكثره على أطراف دوما الشمالية.",
+      "xKm": 0.37,
+      "zKm": -0.89,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "وراء الطريق الدولي",
+      "caption": "بناء جديد يظهر في الشمال الغربي، وراء طريق دمشق حلب الدولي.",
+      "xKm": -3.26,
+      "zKm": -1.26,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "شمال شرق دوما",
+      "caption": "البناء يتسع في الطرف الشمالي الشرقي لدوما.",
+      "xKm": 0.8,
+      "zKm": -0.91,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "جنوب دوما",
+      "caption": "البناء يتسع جنوب دوما.",
+      "xKm": -0.02,
+      "zKm": 2.43,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 11.7,
+    "1985": 13.2,
+    "2000": 19.7,
+    "2010": 24.2,
+    "2020": 26.7
+  },
+  "landmarks": [
+    {
+      "name": "جامع دوما الكبير",
+      "year": 1983,
+      "xKm": -0.11,
+      "zKm": 0.08,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "major mosque"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20160402",
+    "dateLabel": "نيسان 2016",
+    "counts": {
+      "D": 1377,
+      "S": 2412,
+      "M": 2467
+    },
+    "total": 6256
+  }
+}

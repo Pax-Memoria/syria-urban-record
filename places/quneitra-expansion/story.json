@@ -1,0 +1,187 @@
+{
+  "title": "القنيطرة · خريطة تاريخية للتوسع العمراني 1943–2020",
+  "lat": 33.15,
+  "lon": 35.85,
+  "halfKm": 5.0,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1943: Levant 1:50,000 sheet Qnaitra (Feb 1943), Wikimedia Commons · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1943.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1943:",
+      "caption": "القنيطرة عام 1943 بلدة على طريق دمشق. هُدمت عام 1974، فلا تظهر في صور الأقمار الصناعية بعد ذلك.",
+      "xKm": -2.49,
+      "zKm": 2.8,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1943–1975:",
+      "caption": "هُدمت القنيطرة عام 1974 ولم يبقَ منها إلا حدودها. البناء القليل هنا في خان أرنبة.",
+      "xKm": 3.59,
+      "zKm": -3.94,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "النمو قليل، وأكبر بلدة قريبة هي خان أرنبة.",
+      "xKm": 3.8,
+      "zKm": -3.99,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "مدينة البعث تُبنى منذ عام 1986 مركزًا إداريًا للمحافظة.",
+      "xKm": 1.52,
+      "zKm": -2.18,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "خان أرنبة تتسع على الطريق إلى دمشق.",
+      "xKm": 3.94,
+      "zKm": -3.21,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "مدينة البعث تتسع، وتُعرف اليوم باسم مدينة السلام.",
+      "xKm": 1.39,
+      "zKm": -2.39,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1943:",
+      "name": "القنيطرة القديمة",
+      "caption": "القنيطرة عام 1943 بلدة على طريق دمشق. هُدمت عام 1974، فلا تظهر في صور الأقمار الصناعية بعد ذلك.",
+      "xKm": -2.49,
+      "zKm": 2.8,
+      "era": "1943"
+    },
+    {
+      "year": "1943–1975:",
+      "name": "خان أرنبة",
+      "caption": "هُدمت القنيطرة عام 1974 ولم يبقَ منها إلا حدودها. البناء القليل هنا في خان أرنبة.",
+      "xKm": 3.59,
+      "zKm": -3.94,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "خان أرنبة",
+      "caption": "النمو قليل، وأكبر بلدة قريبة هي خان أرنبة.",
+      "xKm": 3.8,
+      "zKm": -3.99,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "مدينة البعث",
+      "caption": "مدينة البعث تُبنى منذ عام 1986 مركزًا إداريًا للمحافظة.",
+      "xKm": 1.52,
+      "zKm": -2.18,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "خان أرنبة",
+      "caption": "خان أرنبة تتسع على الطريق إلى دمشق.",
+      "xKm": 3.94,
+      "zKm": -3.21,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "مدينة السلام",
+      "caption": "مدينة البعث تتسع، وتُعرف اليوم باسم مدينة السلام.",
+      "xKm": 1.39,
+      "zKm": -2.39,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 0.3,
+    "1985": 0.3,
+    "2000": 0.7,
+    "2010": 0.9,
+    "2020": 1.2
+  },
+  "landmarks": [
+    {
+      "name": "كنيسة القديس جاورجيوس",
+      "year": 1931,
+      "xKm": -2.21,
+      "zKm": 2.5,
+      "atEvent": 0,
+      "era": "1943",
+      "kind": "major church"
+    },
+    {
+      "name": "المشفى الوطني",
+      "year": 2005,
+      "xKm": 2.61,
+      "zKm": -2.32,
+      "atEvent": 4,
+      "era": "2010",
+      "kind": "hospital"
+    }
+  ]
+}

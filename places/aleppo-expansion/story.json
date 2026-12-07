@@ -1,0 +1,270 @@
+{
+  "title": "حلب · خريطة تاريخية للتوسع العمراني 1942–2020",
+  "lat": 36.2146,
+  "lon": 37.1559,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1942: Levant 1:50,000 sheet Alep (FFL print Aug 1942), National Library of Australia · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2016-09 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1942.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1942:",
+      "caption": "حلب حول قلعتها وأسواقها القديمة، مع أحياء جديدة شمالاً وغرباً. لوحة 1942 لا تغطي أقصى الشمال.",
+      "xKm": 0.57,
+      "zKm": 1.69,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1942–1975:",
+      "caption": "المدينة تتسع في كل الاتجاهات حول نواتها القديمة.",
+      "xKm": -1.88,
+      "zKm": -0.38,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع قليلًا في الجنوب الغربي نحو الحمدانية.",
+      "xKm": -3.43,
+      "zKm": 3.21,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يتسع في الشمال الشرقي، ومنه حي الحيدرية.",
+      "xKm": 3.43,
+      "zKm": -2.58,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "مشاريع السكن تتسع في الجنوب الغربي، ومنها مشروع 1070 شقة.",
+      "xKm": -5.0,
+      "zKm": 5.31,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يتسع غربًا قرب حي حلب الجديدة.",
+      "xKm": -4.84,
+      "zKm": 0.42,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1942:",
+      "name": "القلعة",
+      "caption": "حلب حول قلعتها وأسواقها القديمة، مع أحياء جديدة شمالاً وغرباً. لوحة 1942 لا تغطي أقصى الشمال.",
+      "xKm": 0.57,
+      "zKm": 1.69,
+      "era": "1942"
+    },
+    {
+      "year": "1942–1975:",
+      "name": "غرب المدينة",
+      "caption": "المدينة تتسع في كل الاتجاهات حول نواتها القديمة.",
+      "xKm": -1.88,
+      "zKm": -0.38,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "قرب الحمدانية",
+      "caption": "البناء يتسع قليلًا في الجنوب الغربي نحو الحمدانية.",
+      "xKm": -3.43,
+      "zKm": 3.21,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "الحيدرية",
+      "caption": "البناء يتسع في الشمال الشرقي، ومنه حي الحيدرية.",
+      "xKm": 3.43,
+      "zKm": -2.58,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "مشروع 1070 شقة",
+      "caption": "مشاريع السكن تتسع في الجنوب الغربي، ومنها مشروع 1070 شقة.",
+      "xKm": -5.0,
+      "zKm": 5.31,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "قرب حلب الجديدة",
+      "caption": "البناء يتسع غربًا قرب حي حلب الجديدة.",
+      "xKm": -4.84,
+      "zKm": 0.42,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 52.2,
+    "1985": 56.2,
+    "2000": 77.3,
+    "2010": 92.0,
+    "2020": 97.3
+  },
+  "landmarks": [
+    {
+      "name": "محطة بغداد",
+      "year": 1912,
+      "xKm": -0.73,
+      "zKm": 0.08,
+      "atEvent": 0,
+      "era": "1942",
+      "kind": "railway station"
+    },
+    {
+      "name": "السراي الكبير",
+      "year": 1933,
+      "xKm": 0.62,
+      "zKm": 1.93,
+      "atEvent": 0,
+      "era": "1942",
+      "kind": "civic building (destroyed 2014; site now an empty lot)"
+    },
+    {
+      "name": "ملعب حلب البلدي",
+      "year": 1948,
+      "xKm": -1.82,
+      "zKm": 1.5,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "stadium"
+    },
+    {
+      "name": "الحديقة العامة",
+      "year": 1949,
+      "xKm": -0.77,
+      "zKm": 0.5,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "public park"
+    },
+    {
+      "name": "الصالة الرياضية بالجميلية",
+      "year": 1978,
+      "xKm": -0.94,
+      "zKm": 0.98,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "indoor sports arena"
+    },
+    {
+      "name": "جامع التوحيد",
+      "year": 1981,
+      "xKm": -0.22,
+      "zKm": 0.03,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "mosque"
+    },
+    {
+      "name": "ملعب الحمدانية",
+      "year": 1986,
+      "xKm": -3.21,
+      "zKm": 3.23,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "stadium"
+    },
+    {
+      "name": "جامع الرحمن",
+      "year": 1994,
+      "xKm": -1.59,
+      "zKm": -0.19,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "mosque"
+    },
+    {
+      "name": "ملعب حلب الدولي",
+      "year": 2007,
+      "xKm": -3.44,
+      "zKm": 3.29,
+      "atEvent": 4,
+      "era": "2010",
+      "kind": "stadium"
+    },
+    {
+      "name": "حديقة الصنوبري",
+      "year": 2011,
+      "xKm": 0.57,
+      "zKm": -1.29,
+      "atEvent": 5,
+      "era": "2020",
+      "kind": "public park with amphitheatre"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20160918",
+    "dateLabel": "أيلول 2016",
+    "counts": {
+      "D": 4516,
+      "S": 14029,
+      "M": 15465
+    },
+    "total": 34010
+  }
+}

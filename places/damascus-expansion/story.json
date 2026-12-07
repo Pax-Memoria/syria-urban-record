@@ -1,0 +1,261 @@
+{
+  "title": "دمشق · خريطة تاريخية للتوسع العمراني 1906–2020",
+  "lat": 33.515,
+  "lon": 36.285,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "1906: Baedeker plan · built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2016-04 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1906.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 5
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1906:",
+      "caption": "دمشق داخل السور، ومعها حي الميدان جنوبًا والصالحية على سفح قاسيون.",
+      "xKm": 2.0,
+      "zKm": 0.39,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1906–1975:",
+      "caption": "المدينة تخرج من أسوارها غربًا وشمالًا، ويضع إيكوشار مخططها العام عام 1968.",
+      "xKm": -0.19,
+      "zKm": -0.33,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "السكن غير المنظم يتسع على أطراف المدينة، ومنه حي عش الورور على سفح قاسيون.",
+      "xKm": 3.96,
+      "zKm": -5.43,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يتجه نحو الشمال الغربي على امتداد وادي بردى، فتقوم ضاحية دمّر.",
+      "xKm": -5.99,
+      "zKm": -1.19,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "جرمانا تتسع بسرعة بعد عام 2003 مع وصول اللاجئين العراقيين.",
+      "xKm": 5.63,
+      "zKm": 2.33,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يصل في الشمال الغربي إلى جمرايا، على أطراف قدسيا.",
+      "xKm": -5.24,
+      "zKm": -5.91,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1906:",
+      "name": "المدينة القديمة",
+      "caption": "دمشق داخل السور، ومعها حي الميدان جنوبًا والصالحية على سفح قاسيون.",
+      "xKm": 2.0,
+      "zKm": 0.39,
+      "era": "1906"
+    },
+    {
+      "year": "1906–1975:",
+      "name": "أبو رمانة والمالكي",
+      "caption": "المدينة تخرج من أسوارها غربًا وشمالًا، ويضع إيكوشار مخططها العام عام 1968.",
+      "xKm": -0.19,
+      "zKm": -0.33,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "عش الورور",
+      "caption": "السكن غير المنظم يتسع على أطراف المدينة، ومنه حي عش الورور على سفح قاسيون.",
+      "xKm": 3.96,
+      "zKm": -5.43,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "ضاحية دمّر",
+      "caption": "البناء يتجه نحو الشمال الغربي على امتداد وادي بردى، فتقوم ضاحية دمّر.",
+      "xKm": -5.99,
+      "zKm": -1.19,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "جرمانا",
+      "caption": "جرمانا تتسع بسرعة بعد عام 2003 مع وصول اللاجئين العراقيين.",
+      "xKm": 5.63,
+      "zKm": 2.33,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "جمرايا",
+      "caption": "البناء يصل في الشمال الغربي إلى جمرايا، على أطراف قدسيا.",
+      "xKm": -5.24,
+      "zKm": -5.91,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 58.7,
+    "1985": 64.7,
+    "2000": 83.1,
+    "2010": 94.0,
+    "2020": 100.8
+  },
+  "landmarks": [
+    {
+      "name": "محطة الحجاز",
+      "year": 1917,
+      "xKm": 0.92,
+      "zKm": 0.42,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "railway station"
+    },
+    {
+      "name": "المتحف الوطني",
+      "year": 1936,
+      "xKm": 0.47,
+      "zKm": 0.28,
+      "atEvent": 1,
+      "era": "1975",
+      "kind": "museum"
+    },
+    {
+      "name": "ملعب الجلاء",
+      "year": 1976,
+      "xKm": -2.97,
+      "zKm": 1.44,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "stadium"
+    },
+    {
+      "name": "المكتبة الوطنية",
+      "year": 1983,
+      "xKm": -0.68,
+      "zKm": -0.03,
+      "atEvent": 2,
+      "era": "1985",
+      "kind": "public library"
+    },
+    {
+      "name": "المستشفى الوطني الجامعي",
+      "year": 1988,
+      "xKm": -1.4,
+      "zKm": 1.03,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "hospital"
+    },
+    {
+      "name": "جسر البرامكة – أبو رمانة",
+      "year": 1992,
+      "xKm": 0.36,
+      "zKm": 0.24,
+      "atEvent": 3,
+      "era": "2000",
+      "kind": "bridge"
+    },
+    {
+      "name": "دار الأوبرا",
+      "year": 2004,
+      "xKm": -0.61,
+      "zKm": 0.29,
+      "atEvent": 4,
+      "era": "2010",
+      "kind": "opera house / cultural centre"
+    },
+    {
+      "name": "شام سيتي سنتر",
+      "year": 2006,
+      "xKm": -0.99,
+      "zKm": 1.59,
+      "atEvent": 4,
+      "era": "2010",
+      "kind": "shopping mall (market hall)"
+    },
+    {
+      "name": "ملعب المحافظة",
+      "year": 2013,
+      "xKm": 0.03,
+      "zKm": 2.09,
+      "atEvent": 5,
+      "era": "2020",
+      "kind": "stadium"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20160402",
+    "dateLabel": "نيسان 2016",
+    "counts": {
+      "D": 5855,
+      "S": 6824,
+      "M": 5722
+    },
+    "total": 18401
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "title": "السويداء · خريطة تاريخية للتوسع العمراني 1975–2020",
+  "lat": 32.7071,
+  "lon": 36.5763,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1975:",
+      "caption": "المدينة على السفح الغربي لجبل العرب.",
+      "xKm": -0.64,
+      "zKm": -0.2,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع قليلًا في بلدة قنوات شمال شرق المدينة.",
+      "xKm": 3.83,
+      "zKm": -5.13,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يتسع شمالًا في رجم الزيتون.",
+      "xKm": 0.1,
+      "zKm": -2.1,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يتسع في الجنوب الشرقي باتجاه مصاد.",
+      "xKm": 1.1,
+      "zKm": 1.85,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يتسع جنوبًا على أطراف المدينة.",
+      "xKm": -1.04,
+      "zKm": 2.89,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1975:",
+      "name": "وسط المدينة",
+      "caption": "المدينة على السفح الغربي لجبل العرب.",
+      "xKm": -0.64,
+      "zKm": -0.2,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "قنوات",
+      "caption": "البناء يتسع قليلًا في بلدة قنوات شمال شرق المدينة.",
+      "xKm": 3.83,
+      "zKm": -5.13,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "رجم الزيتون",
+      "caption": "البناء يتسع شمالًا في رجم الزيتون.",
+      "xKm": 0.1,
+      "zKm": -2.1,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "باتجاه مصاد",
+      "caption": "البناء يتسع في الجنوب الشرقي باتجاه مصاد.",
+      "xKm": 1.1,
+      "zKm": 1.85,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "جنوب المدينة",
+      "caption": "البناء يتسع جنوبًا على أطراف المدينة.",
+      "xKm": -1.04,
+      "zKm": 2.89,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 8.7,
+    "1985": 9.9,
+    "2000": 14.0,
+    "2010": 18.6,
+    "2020": 21.6
+  },
+  "landmarks": [
+    {
+      "name": "متحف السويداء",
+      "year": 1990,
+      "xKm": 0.38,
+      "zKm": -1.56,
+      "atEvent": 2,
+      "era": "2000",
+      "kind": "museum"
+    }
+  ]
+}

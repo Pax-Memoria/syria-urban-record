@@ -1,0 +1,193 @@
+{
+  "title": "الرقة · خريطة تاريخية للتوسع العمراني 1975–2020",
+  "lat": 35.9525,
+  "lon": 39.0094,
+  "halfKm": 7.5,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "fadeOutSec": 1.8,
+  "credit": "built-up 1975–2020: GHSL, EC JRC (CC BY 4.0) · © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA) · structural damage: UNITAR-UNOSAT (CC BY-SA), imagery 2017-10 · DEM: SRTM ",
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1975.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_1985.webp",
+      "fadeDur": 1.7,
+      "atEvent": 1
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2000.webp",
+      "fadeDur": 1.7,
+      "atEvent": 2
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2010.webp",
+      "fadeDur": 1.7,
+      "atEvent": 3
+    },
+    {
+      "t": 0,
+      "file": "layers/historical/exp_2020.webp",
+      "fadeDur": 1.7,
+      "atEvent": 4
+    },
+    {
+      "t": 60,
+      "file": "layers/historical/exp_modern.webp",
+      "fadeDur": 1.9
+    }
+  ],
+  "historicalEvents": [
+    {
+      "year": "1975:",
+      "caption": "المدينة على الضفة الشمالية لنهر الفرات.",
+      "xKm": 0.23,
+      "zKm": 0.28,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1975–1985:",
+      "caption": "البناء يتسع شمالًا في حي البعث.",
+      "xKm": 1.05,
+      "zKm": -1.72,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1985–2000:",
+      "caption": "البناء يتسع غربًا في حي الدرعية.",
+      "xKm": -2.5,
+      "zKm": -1.09,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2000–2010:",
+      "caption": "البناء يتسع شرقًا في حي تشرين.",
+      "xKm": 2.76,
+      "zKm": -1.34,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2010–2020:",
+      "caption": "البناء يتسع في الطرف الشرقي، في حي البتاني.",
+      "xKm": 2.65,
+      "zKm": -0.34,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1975:",
+      "name": "وسط المدينة",
+      "caption": "المدينة على الضفة الشمالية لنهر الفرات.",
+      "xKm": 0.23,
+      "zKm": 0.28,
+      "era": "1975"
+    },
+    {
+      "year": "1975–1985:",
+      "name": "البعث",
+      "caption": "البناء يتسع شمالًا في حي البعث.",
+      "xKm": 1.05,
+      "zKm": -1.72,
+      "era": "1985"
+    },
+    {
+      "year": "1985–2000:",
+      "name": "الدرعية",
+      "caption": "البناء يتسع غربًا في حي الدرعية.",
+      "xKm": -2.5,
+      "zKm": -1.09,
+      "era": "2000"
+    },
+    {
+      "year": "2000–2010:",
+      "name": "تشرين",
+      "caption": "البناء يتسع شرقًا في حي تشرين.",
+      "xKm": 2.76,
+      "zKm": -1.34,
+      "era": "2010"
+    },
+    {
+      "year": "2010–2020:",
+      "name": "البتاني",
+      "caption": "البناء يتسع في الطرف الشرقي، في حي البتاني.",
+      "xKm": 2.65,
+      "zKm": -0.34,
+      "era": "2020"
+    }
+  ],
+  "builtAreaKm2": {
+    "1975": 18.2,
+    "1985": 19.3,
+    "2000": 22.3,
+    "2010": 25.3,
+    "2020": 28.1
+  },
+  "landmarks": [
+    {
+      "name": "جسر المنصور",
+      "year": 1942,
+      "xKm": 0.13,
+      "zKm": 2.16,
+      "atEvent": 0,
+      "era": "1975",
+      "kind": "bridge"
+    },
+    {
+      "name": "محطة قطار الرقة",
+      "year": 1972,
+      "xKm": 0.08,
+      "zKm": -1.56,
+      "atEvent": 0,
+      "era": "1975",
+      "kind": "railway station"
+    },
+    {
+      "name": "متحف الرقة الأثري",
+      "year": 1981,
+      "xKm": 0.66,
+      "zKm": 0.74,
+      "atEvent": 1,
+      "era": "1985",
+      "kind": "museum"
+    },
+    {
+      "name": "مسجد أويس القرني",
+      "year": 2003,
+      "xKm": 1.84,
+      "zKm": 1.15,
+      "atEvent": 3,
+      "era": "2010",
+      "kind": "mosque / shrine"
+    }
+  ],
+  "damage": {
+    "file": "layers/damage/damage.webp",
+    "date": "20171021",
+    "dateLabel": "تشرين الأول 2017",
+    "counts": {
+      "D": 3326,
+      "S": 3962,
+      "M": 5493
+    },
+    "total": 12781
+  }
+}
