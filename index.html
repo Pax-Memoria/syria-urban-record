@@ -462,7 +462,7 @@ async function init() {
     const src = document.getElementById('sourcesLink'), cmp = document.getElementById('compareLink'), lng = document.getElementById('langLink');
     if (LANG === 'en') {
       if (src) { src.href = 'sources.en.html'; src.innerHTML = '<span class="lang-long">About the map</span><span class="lang-short">About</span>'; src.title = 'About the map'; }
-      if (cmp) { cmp.textContent = 'Compare'; cmp.title = 'Compare the cities (film with Arabic text)'; }
+      if (cmp) { cmp.textContent = 'Compare'; cmp.title = 'Compare the cities'; cmp.href = 'compare.html?lang=en'; }
       if (lng) { lng.innerHTML = '<span class="lang-long">العربية</span><span class="lang-short">ع</span>'; lng.title = 'العربية'; lng.lang = 'ar'; }
       const hn = document.getElementById('homeHeroName'), hs = document.getElementById('homeHeroSub');
       if (hn) hn.textContent = 'Syria Urban Record';
