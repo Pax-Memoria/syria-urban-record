@@ -28,7 +28,7 @@ The aim of this work is for the data to serve as an open, dated reference for mo
 - **The map on the Pax Memoria website:** https://paxmemoria.org/syria-urban-record/
 - **This copy:** open `index.html` from a web server. The English version is at `?lang=en`. It does not include the Thmanyah fonts, whose licence covers the Pax Memoria website only, so the pages use system fonts.
 - **Data:** the `data/` folder holds a package for each city and one for all fourteen cities, and `sources.en.html` describes what they contain.
-- **Sources, method, and limitations:** in `sources.en.html`. The English text is a translation of the Arabic original, and the Arabic applies if the two differ.
+- **Sources, method, and limitations:** in `sources.en.html`.
 
 ## Run it locally
 
